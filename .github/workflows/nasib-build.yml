@@ -1,0 +1,49 @@
+name: Build APK
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-go@v5
+        with:
+          go-version: 'stable'
+      - uses: android-actions/setup-android@v3
+      - name: SDK, NDK, CMake, SWIG
+        run: |
+          sdkmanager "ndk;27.2.12479018" "cmake;3.22.1" "platforms;android-36" "build-tools;36.0.0"
+          sudo apt-get update && sudo apt-get install -y swig
+      - name: Build fdroid debug APK
+        env:
+          ANDROID_NDK_HOME: ${{ env.ANDROID_HOME }}/ndk/27.2.12479018
+        run: |
+          chmod +x gradlew
+          ./gradlew :mobile:assembleFdroidDebug --stacktrace --no-daemon
+      - name: Collect
+        run: |
+          mkdir out
+          find mobile/build/outputs/apk -name "*.apk" -exec cp {} out/ \;
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nasib-apk
+          path: out/*.apk
+      - name: Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: Nasib build ${{ github.run_number }}
+          prerelease: true
+          files: out/*.apk
