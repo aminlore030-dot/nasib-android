@@ -81,6 +81,7 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.navigation.NavController
 import com.windscribe.mobile.R
+import com.windscribe.mobile.autosearch.AutoSearchBar
 import com.windscribe.mobile.ui.common.AnimatedIPAddress
 import com.windscribe.mobile.ui.common.AppConnectButton
 import com.windscribe.mobile.ui.common.LocationImage
@@ -361,6 +362,14 @@ private fun CompactUI(
             contentAlignment = Alignment.TopEnd,
         ) {
             AppConnectButton(connectionViewmodel)
+        }
+        if (!searchState) {
+            Box(
+                modifier = Modifier.fillMaxSize(),
+                contentAlignment = Alignment.BottomCenter,
+            ) {
+                AutoSearchBar()
+            }
         }
         if (searchState) {
             SearchServerList(serverViewModel, connectionViewmodel, homeViewmodel)

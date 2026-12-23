@@ -21,7 +21,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import com.windscribe.mobile.autosearch.AutoSearchStrings
 import com.windscribe.mobile.ui.AppStartActivity
 import com.windscribe.mobile.ui.common.PreferenceBackground
 import com.windscribe.mobile.ui.common.openUrl
@@ -60,6 +62,14 @@ fun AboutScreen() {
                     Spacer(modifier = Modifier.height(12.dp))
                 }
             }
+            Spacer(modifier = Modifier.height(20.dp))
+            Text(
+                AutoSearchStrings.CREDIT,
+                style = font16,
+                color = MaterialTheme.colorScheme.primaryTextColor.copy(alpha = 0.7f),
+                modifier = Modifier.fillMaxWidth(),
+                textAlign = TextAlign.Center,
+            )
         }
     }
 }
