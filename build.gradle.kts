@@ -1,6 +1,6 @@
 // Top-level build file where you can add configuration options common to all sub-projects/modules.
 extra["AppName"] = "Windscribe"
-extra["AppId"] = "com.windscribe.vpn"
+extra["AppId"] = "com.aminparsa.abpardevpn"
 extra["appMinSdk"] = 24
 extra["appTargetSdk"] = 36
 extra["appCompiledSdk"] = 36
