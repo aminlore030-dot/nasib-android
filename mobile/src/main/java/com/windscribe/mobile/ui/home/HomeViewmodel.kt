@@ -166,28 +166,9 @@ class HomeViewmodelImpl
         }
 
         private fun observeConnectionCount() {
-            viewModelScope.launch(Dispatchers.IO) {
-                vpnConnectionStateManager.connectionCount.collectLatest { count ->
-                    val showCount = preferences.powerWhiteListDialogCount
-                    val askForPowerWhiteListPermission =
-                        count > 1 && !isIgnoringBatteryOptimizations(appContext) && showCount < 3
-                    if (askForPowerWhiteListPermission &&
-                        !isIgnoringBatteryOptimizations(appContext)
-                    ) {
-                        _goto.emit(HomeGoto.PowerWhitelist)
-                    }
-                    val user = _userState.value
-                    if (user is UserState.Free &&
-                        !user.isGhost &&
-                        user.registerDays > 30 &&
-                        count >= 10 &&
-                        preferences.alreadyShownShareAppLink.not()
-                    ) {
-                        preferences.alreadyShownShareAppLink = true
-                        _goto.emit(HomeGoto.ShareAppLink)
-                    }
-                }
-            }
+            // abpardevpn: no screens pop up after a connection. Upstream opened the battery
+            // whitelist screen from the second connection on and a share-the-app screen after ten;
+            // both stay reachable from settings/menu instead.
         }
 
         private fun fetchUserState() {

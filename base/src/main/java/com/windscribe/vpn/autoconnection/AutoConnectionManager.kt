@@ -54,6 +54,13 @@ class AutoConnectionManager(
 ) {
     private var continuation: CancellableContinuation<Boolean>? = null
 
+    /**
+     * abpardevpn: set while the one-button auto search drives connects, so failure screens do not
+     * pop up between the locations it walks through; it reports progress on its own button.
+     */
+    @Volatile
+    var suppressDialogs: Boolean = false
+
     @Volatile
     private var attemptJob: Job? = null
     private val logger = LoggerFactory.getLogger("vpn")
@@ -581,7 +588,8 @@ class AutoConnectionManager(
 
     private fun showAllProtocolFailedDialog() {
         val launched =
-            appContext.applicationInterface.launchFragment(
+            !suppressDialogs &&
+                appContext.applicationInterface.launchFragment(
                 emptyList(),
                 FragmentType.AllProtocolFailed,
                 autoConnectionModeCallback =
@@ -667,7 +675,12 @@ class AutoConnectionManager(
             return
         }
         val netWorkName = networkInfoManager.networkInfo.value?.networkName
-        if (netWorkName != null) {
+        if (netWorkName != null && QUIET_UI) {
+            // abpardevpn: no "set as preferred protocol?" screen after a successful connect.
+            // The protocol that just worked is remembered for this network silently.
+            logger.debug("Saving working protocol as preferred without asking.")
+            setProtocolAsPreferred(protocolInformation)
+        } else if (netWorkName != null) {
             logger.debug("Showing set as preferred protocol dialog.")
             val launched =
                 appContext.applicationInterface.launchFragment(
@@ -812,12 +825,14 @@ class AutoConnectionManager(
                     }
                 }
             }
+        // abpardevpn: fail over to the next protocol silently instead of showing a countdown screen.
         val launched =
-            appContext.applicationInterface.launchFragment(
-                protocolInformation,
-                FragmentType.ConnectionFailure,
-                autoConnectionModeCallback = callback,
-            )
+            !QUIET_UI &&
+                appContext.applicationInterface.launchFragment(
+                    protocolInformation,
+                    FragmentType.ConnectionFailure,
+                    autoConnectionModeCallback = callback,
+                )
         if (launched) {
             return
         }
@@ -930,7 +945,8 @@ class AutoConnectionManager(
 
     private fun showManualModeFailedDialog() {
         val launched =
-            appContext.applicationInterface.launchFragment(
+            !suppressDialogs &&
+                appContext.applicationInterface.launchFragment(
                 emptyList(),
                 FragmentType.ManualModeFailed,
                 autoConnectionModeCallback =
@@ -965,5 +981,10 @@ class AutoConnectionManager(
                 block(next())
             }
         }
+    }
+
+    private companion object {
+        /** abpardevpn: never interrupt a connect with protocol prompts. */
+        const val QUIET_UI = true
     }
 }

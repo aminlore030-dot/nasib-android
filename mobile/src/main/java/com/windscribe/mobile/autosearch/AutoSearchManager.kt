@@ -86,6 +86,7 @@ class AutoSearchManager
             if (isRunning) return
             job =
                 appScope.launch(Dispatchers.IO) {
+                    autoConnectionManager.suppressDialogs = true
                     try {
                         search()
                     } catch (e: CancellationException) {
@@ -93,6 +94,8 @@ class AutoSearchManager
                     } catch (e: Exception) {
                         logger.error("Auto search failed", e)
                         _state.value = AutoSearchState.Failed(AutoSearchStrings.ERROR)
+                    } finally {
+                        autoConnectionManager.suppressDialogs = false
                     }
                 }
         }
