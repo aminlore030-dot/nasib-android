@@ -14,7 +14,7 @@
     <string name="small_password">आपका पासवर्ड कम से कम 8 अक्षरों का होना चाहिए (जैसे \"Hello1234\", \"Solyanka\")।</string>
     <string name="common_password">आपके द्वारा दर्ज किया गया पासवर्ड आमतौर पर इस्तेमाल किया जाता है और सुरक्षित नहीं है।</string>
     <string name="password_requirement">8 या अधिक अक्षर, जिनमें कम से कम एक बड़ा और एक छोटा अक्षर हो (जैसे \"Hello1234\", \"Solyanka\")।</string>
-    <string name="failed_network_alert">ऐसा लगता है कि आप एक अत्यधिक प्रतिबंधात्मक नेटवर्क पर हैं जो Windscribe को ब्लॉक कर रहा है। कृपया मुख्य स्क्रीन पर "आपातकालीन कनेक्ट" फीचर का उपयोग करें और फिर से साइनअप या लॉगिन करने का प्रयास करें। यदि आप सफल नहीं होते हैं, तो कृपया हमसे संपर्क करें।</string>
+    <string name="failed_network_alert">ऐसा लगता है कि आप एक अत्यधिक प्रतिबंधात्मक नेटवर्क पर हैं जो abpardevpn को ब्लॉक कर रहा है। कृपया मुख्य स्क्रीन पर "आपातकालीन कनेक्ट" फीचर का उपयोग करें और फिर से साइनअप या लॉगिन करने का प्रयास करें। यदि आप सफल नहीं होते हैं, तो कृपया हमसे संपर्क करें।</string>
     <string name="failed_network_title">प्रतिबंधात्मक नेटवर्क का पता चला</string>
     <string name="fa_required_error">2FA कोड आवश्यक है</string>
     <string name="fa_invalid_error">अमान्य 2FA कोड</string>
@@ -558,7 +558,7 @@
     <string name="confirmed_email_required">पुष्टि की गई ईमेल आवश्यक है।</string>
     <string name="voucher_code_used_already">वाउचर कोड पहले से ही उपयोग किया गया है।</string>
     <string name="power_whitelist_title">बैटरी अनुकूलन अक्षम करें</string>
-    <string name="power_whitelist_summary">स्थिर कनेक्शन बनाए रखने के लिए कृपया Windscribe को बैटरी अनुकूलन सेटिंग्स से हटा दें। यह IKEv2 कनेक्शन के लिए निर्बाध सेवा सुनिश्चित करेगा।</string>
+    <string name="power_whitelist_summary">स्थिर कनेक्शन बनाए रखने के लिए कृपया abpardevpn को बैटरी अनुकूलन सेटिंग्स से हटा दें। यह IKEv2 कनेक्शन के लिए निर्बाध सेवा सुनिश्चित करेगा।</string>
     <string name="never_aks_again_for_permission">फिर से न पूछें</string>
     <string name="slide_puzzle_piece_into_place">बाईं छवि को दाईं ओर के खाली स्थान में खिसकाएँ</string>
     <string name="complete_puzzle_to_continue">जारी रखने के लिए पहेली पूर्ण करें</string>
@@ -636,7 +636,7 @@
     <string name="add_two_fa">2FA जोड़ें</string>
     <string name="already_have_account_log_in">पहले से ही एक खाता है? लॉग इन करें</string>
     <string name="alternate">वैकल्पिक</string>
-    <string name="anti_censorship_screen_description">ये प्रदर्शन को कम करते हैं, केवल तभी सक्षम करें जब Windscribe सामान्य रूप से कनेक्ट न हो।</string>
+    <string name="anti_censorship_screen_description">ये प्रदर्शन को कम करते हैं, केवल तभी सक्षम करें जब abpardevpn सामान्य रूप से कनेक्ट न हो।</string>
     <string name="anti_censorship_screen_title">सेंसरशिप विरोधी</string>
     <string name="anti_censorship_settings">सेंसरशिप विरोधी सेटिंग्स</string>
     <string name="config_title">कॉन्फ़िग शीर्षक</string>
@@ -698,9 +698,9 @@
     <string name="notification_action_connect">कनेक्ट करें</string>
     <string name="notification_action_turn_off">बंद करें</string>
     <string name="accessibility_status_paused">रोका गया, आपका ट्रैफ़िक सुरक्षित नहीं है</string>
-    <string name="accessibility_status_blocked">ब्लॉक है, जब तक आप Windscribe बंद नहीं करते तब तक आपका इंटरनेट बंद रहेगा</string>
-    <string name="notification_account_banned">खाता प्रतिबंधित — इंटरनेट बहाल करने के लिए Windscribe बंद करें</string>
-    <string name="notification_account_expired">खाता समाप्त — इंटरनेट बहाल करने के लिए Windscribe बंद करें, फिर अपग्रेड करें</string>
+    <string name="accessibility_status_blocked">ब्लॉक है, जब तक आप abpardevpn बंद नहीं करते तब तक आपका इंटरनेट बंद रहेगा</string>
+    <string name="notification_account_banned">खाता प्रतिबंधित — इंटरनेट बहाल करने के लिए abpardevpn बंद करें</string>
+    <string name="notification_account_expired">खाता समाप्त — इंटरनेट बहाल करने के लिए abpardevpn बंद करें, फिर अपग्रेड करें</string>
     <string name="notification_action_retry">फिर से कोशिश करें</string>
     <string name="notification_awaiting_session">सत्र अपडेट की प्रतीक्षा में</string>
     <string name="notification_blocked">कनेक्ट नहीं हो सका — ट्रैफ़िक ब्लॉक है</string>

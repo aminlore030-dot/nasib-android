@@ -14,7 +14,7 @@
     <string name="small_password">パスワードは 8文字以上にする必要があります。</string>
     <string name="common_password">入力したパスワードは一般的に使用されており、安全ではありません。</string>
     <string name="password_requirement">8文字以上、少なくとも 1つの大文字と小文字を含む</string>
-    <string name="failed_network_alert">Windscribeがブロックされている非常に制限されたネットワークにいるようです。メイン画面の「緊急接続」機能を使用して、再度サインアップまたはログインを試みてください。それでもうまくいかない場合は、私たちに連絡してください。</string>
+    <string name="failed_network_alert">abpardevpnがブロックされている非常に制限されたネットワークにいるようです。メイン画面の「緊急接続」機能を使用して、再度サインアップまたはログインを試みてください。それでもうまくいかない場合は、私たちに連絡してください。</string>
     <string name="failed_network_title">制限されたネットワーク検出</string>
     <string name="fa_required_error">2FAコードが必要です</string>
     <string name="fa_invalid_error">無効な2FAコード</string>
@@ -138,7 +138,7 @@
     <string name="state_auth_failed">認証に失敗しました</string>
     <string name="state_no_network">使用可能なネットワークを待機しています</string>
     <string name="news_feed">ニュースフィード</string>
-    <string name="news_feed_welcome">アナウンスメントと一般的なWindscribe関連のニュースはここにあります。もしかしたら美味しいケーキがあるかも、みんなケーキが大好き!</string>
+    <string name="news_feed_welcome">アナウンスメントと一般的なabpardevpn関連のニュースはここにあります。もしかしたら美味しいケーキがあるかも、みんなケーキが大好き!</string>
     <string name="news_feed_welcome_title">Windscribeへようこそ</string>
     <string name="rate_the_app">レートWindscribe</string>
     <string name="may_be_later">たぶん後で</string>
@@ -208,7 +208,7 @@
     <string name="help_me">助けてください！</string>
     <string name="logout">ログアウトする</string>
     <string name="preference">設定</string>
-    <string name="logout_alert_description">Windscribeからログアウトしてもよろしいですか?</string>
+    <string name="logout_alert_description">abpardevpnからログアウトしてもよろしいですか?</string>
     <string name="sort_by">場所の順序</string>
     <string name="display_latency">遅延表示</string>
     <string name="preferred_language">言語</string>
@@ -228,7 +228,7 @@
     <string name="apps">アプリ</string>
     <string name="always_on">常時接続VPN</string>
     <string name="always_on_warning">「常時オン」VPNを使用すると、AndroidはVPN接続を制御し、VPNトンネルがアップしていない限り、データがデバイスから離れないようにすることができます。</string>
-    <string name="always_on_setting">Android 10以降のデバイスでは、デバイスの起動時にWindscribeが起動するように常時接続VPNを設定する必要があります。</string>
+    <string name="always_on_setting">Android 10以降のデバイスでは、デバイスの起動時にabpardevpnが起動するように常時接続VPNを設定する必要があります。</string>
     <string name="forget_network">ネットワークを忘れる</string>
     <string name="network_secured">確保</string>
     <string name="network_unsecured">無担保</string>
@@ -242,7 +242,7 @@
     <string name="auto_start_on_boot">起動時に自動接続</string>
     <string name="enable_start_on_boot">起動時に起動を有効にする</string>
     <string name="grant_permission">権限の付与</string>
-    <string name="reason_for_location_permission">Windscribeは、「ネットワークホワイトリスト」機能を機能させるために、バックグラウンドで実行されている間、位置情報の許可が必要です。 この権限は、Wifiネットワーク名にアクセスするために必要です。この権限は、この機能とGPSスプーフィング機能にのみ使用されます。あなたの位置データはあなたのデバイスから離れず、他の何にも使用されません。</string>
+    <string name="reason_for_location_permission">abpardevpnは、「ネットワークホワイトリスト」機能を機能させるために、バックグラウンドで実行されている間、位置情報の許可が必要です。 この権限は、Wifiネットワーク名にアクセスするために必要です。この権限は、この機能とGPSスプーフィング機能にのみ使用されます。あなたの位置データはあなたのデバイスから離れず、他の何にも使用されません。</string>
     <string name="location_permission_for_ssid">優先プロトコルと自動接続を設定するために必要な場所のアクセス許可。</string>
     <string name="disclaimer">免責事項</string>
     <string name="location_permission">位置情報の許可</string>
@@ -251,7 +251,7 @@
     <string name="feature3">ロギングなし</string>
     <string name="feature4">ストリーミングのロックを解除する</string>
     <string name="knowledge_base">ナレッジベース</string>
-    <string name="knowledge_base_description">Windscribeについて知っておくべきことすべて。</string>
+    <string name="knowledge_base_description">abpardevpnについて知っておくべきことすべて。</string>
     <string name="talk_to_garry">ギャリーと会話する</string>
     <string name="talk_to_garry_description">Siriのようにスマートではありませんが、質問に答えることができます。</string>
     <string name="contact_humans">「人間」に問い合わせる</string>
@@ -358,7 +358,7 @@
     <string name="all">すべての</string>
     <string name="favourite">お気に入り</string>
     <string name="static_ip">静的IP</string>
-    <string name="disconnect_alert_no_network">Windscribe VPNトンネルはネットワーク接続がないため一時停止しています - ネットワーク設定を確認してください</string>
+    <string name="disconnect_alert_no_network">abpardevpn VPNトンネルはネットワーク接続がないため一時停止しています - ネットワーク設定を確認してください</string>
     <string name="node_under_construction_text">この場所はメンテナンス中です。しばらくしてからもう一度お試しいただくか、ステータスページで詳細をご確認ください。https://windscribe.com/status</string>
     <string name="load_loading">読み込み中</string>
     <string name="load_nothing_found">見つかりませんでした</string>
@@ -383,7 +383,7 @@
     <string name="preferred_protocol_description_secondary">このネットワークに最適なプロトコルを選択してください。これにより、すべてのグローバル接続設定が上書きされます。</string>
     <string name="location_order_description">場所リストをアルファベット、国名、または待機時間の昇順で配置します。</string>
     <string name="latency_display_description">遅延を信号強度バーまたはミリ秒単位で表示します。</string>
-    <string name="language_description">Windscribe をサポートされている言語にローカライズします。</string>
+    <string name="language_description">abpardevpn をサポートされている言語にローカライズします。</string>
     <string name="notification_stats_description">通知にトラフィック統計を表示します。</string>
     <string name="location_load_description">ロケーションの負荷を表示します。円弧が小さいほど負荷（使用率）は低くなります。</string>
     <string name="haptic_feedback_description">操作に合わせて振動します</string>
@@ -424,8 +424,8 @@
     <string name="protocol_change_is_not_available_for_custom_config">プロトコルの変更は、カスタム構成では使用できません。</string>
     <string name="disconnect">切断する</string>
     <string name="emergency_connect">緊急接続</string>
-    <string name="emergency_connect_description">Windscribeにアクセスできませんか?当社のサーバーに接続して、制限の厳しいネットワークのブロックを解除します。</string>
-    <string name="emergency_connected_description">これで、Windscribeサーバーに接続されました。もう一度ログインしてみてください。</string>
+    <string name="emergency_connect_description">abpardevpnにアクセスできませんか?当社のサーバーに接続して、制限の厳しいネットワークのブロックを解除します。</string>
+    <string name="emergency_connected_description">これで、abpardevpnサーバーに接続されました。もう一度ログインしてみてください。</string>
     <string name="current_network">現在のネットワーク</string>
     <string name="other_networks">その他のネットワーク</string>
     <string name="required">(必須)</string>
@@ -473,7 +473,7 @@
     <string name="allow_all_the_time_location_access_required">「常に許可する」位置情報へのアクセスが必要です!</string>
     <string name="enable_location_access">位置情報アクセスの有効化</string>
     <string name="location_permission_required">ロケーション許可が必要</string>
-    <string name="foreground_location_permission_reason">Windscribe は \"Network Whitelist\" 機能を動作させるために位置情報の許可を必要とします。 この権限は、Wifiネットワーク名にアクセスするために必要です。この権限は、この機能とGPSスプーフィング機能にのみ使用されます。あなたの位置データはあなたのデバイスから離れず、他の何にも使用されません。</string>
+    <string name="foreground_location_permission_reason">abpardevpn は \"Network Whitelist\" 機能を動作させるために位置情報の許可を必要とします。 この権限は、Wifiネットワーク名にアクセスするために必要です。この権限は、この機能とGPSスプーフィング機能にのみ使用されます。あなたの位置データはあなたのデバイスから離れず、他の何にも使用されません。</string>
     <string name="missing_location_permission">位置情報のアクセス許可がありません</string>
     <string name="location_permission_is_required_to_use_this_feature_go_to_app_settings_permissions_location_and_select_allow_all_the_time">この機能を使用するには、位置情報の許可が必要です。[アプリの設定] &amp;gt; [場所] &amp;gt; [アクセス許可] に移動し、[常に許可] を選択します。</string>
     <string name="anti_censorship">検閲の回避</string>
@@ -558,7 +558,7 @@
     <string name="confirmed_email_required">確認済みのメールアドレスが必要です。</string>
     <string name="voucher_code_used_already">バウチャーコードはすでに使用されています。</string>
     <string name="power_whitelist_title">バッテリー最適化を無効にする</string>
-    <string name="power_whitelist_summary">安定した接続を維持するために、バッテリー最適化設定からWindscribeを削除してください。これにより、IKEv2接続の中断のないサービスが保証されます。</string>
+    <string name="power_whitelist_summary">安定した接続を維持するために、バッテリー最適化設定からabpardevpnを削除してください。これにより、IKEv2接続の中断のないサービスが保証されます。</string>
     <string name="never_aks_again_for_permission">二度と聞かない</string>
     <string name="slide_puzzle_piece_into_place">左の画像を右のくぼみにスライドしてください</string>
     <string name="complete_puzzle_to_continue">続行するにはパズルを完成させます</string>
@@ -636,7 +636,7 @@
     <string name="add_two_fa">2FAを追加</string>
     <string name="already_have_account_log_in">すでにアカウントをお持ちですか？ログイン</string>
     <string name="alternate">代替</string>
-    <string name="anti_censorship_screen_description">これらはパフォーマンスを低下させます。Windscribeが正常に接続できない場合のみ有効にしてください。</string>
+    <string name="anti_censorship_screen_description">これらはパフォーマンスを低下させます。abpardevpnが正常に接続できない場合のみ有効にしてください。</string>
     <string name="anti_censorship_screen_title">検閲回避</string>
     <string name="anti_censorship_settings">検閲回避設定</string>
     <string name="config_title">設定タイトル</string>
@@ -698,9 +698,9 @@
     <string name="notification_action_connect">接続</string>
     <string name="notification_action_turn_off">オフにする</string>
     <string name="accessibility_status_paused">一時停止中、通信は保護されていません</string>
-    <string name="accessibility_status_blocked">遮断中、Windscribe をオフにするまでインターネットは使えません</string>
-    <string name="notification_account_banned">アカウントが停止されました — インターネットに戻るには Windscribe をオフにしてください</string>
-    <string name="notification_account_expired">アカウントの有効期限が切れました — インターネットに戻るには Windscribe をオフにしてからアップグレードしてください</string>
+    <string name="accessibility_status_blocked">遮断中、abpardevpn をオフにするまでインターネットは使えません</string>
+    <string name="notification_account_banned">アカウントが停止されました — インターネットに戻るには abpardevpn をオフにしてください</string>
+    <string name="notification_account_expired">アカウントの有効期限が切れました — インターネットに戻るには abpardevpn をオフにしてからアップグレードしてください</string>
     <string name="notification_action_retry">再試行</string>
     <string name="notification_awaiting_session">セッションの更新を待機中</string>
     <string name="notification_blocked">接続できませんでした — 通信は遮断されています</string>

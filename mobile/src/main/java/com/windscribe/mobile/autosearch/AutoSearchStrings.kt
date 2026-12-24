@@ -13,6 +13,8 @@ object AutoSearchStrings {
     const val NO_LOCATIONS = "سروری برای امتحان پیدا نشد. فهرست سرورها را به‌روز کنید."
     const val ACCOUNT_BLOCKED = "حساب شما اجازه اتصال ندارد."
     const val ERROR = "خطا در جستجوی خودکار"
+    const val BUSY = "لطفاً صبر کنید…"
+    const val CONNECTED_MANUAL = "متصل هستید. برای قطع اتصال بزنید."
     const val CREDIT = "ساخته امین پارسا — بر پایه Windscribe (GPL-2.0)"
 
     fun trying(

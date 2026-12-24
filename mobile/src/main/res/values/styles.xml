@@ -74,8 +74,8 @@
     </style>
 
     <style name="AppTheme.WindLauncher" parent="Theme.SplashScreen">
-        <item name="windowSplashScreenBackground">@color/colorDeepBlue</item>
-        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_static</item>
+        <item name="windowSplashScreenBackground">@color/abpar_navy</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/abpar_splash</item>
         <item name="windowSplashScreenAnimationDuration">1025</item>
         <item name="postSplashScreenTheme">@style/AppTheme</item>
     </style>

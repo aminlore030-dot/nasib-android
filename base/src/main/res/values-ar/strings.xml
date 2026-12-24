@@ -14,7 +14,7 @@
     <string name="small_password">يجب أن تتكون كلمة المرور من 8 أحرف على الأقل (مثل \"Hello1234\"، \"Solyanka\").</string>
     <string name="common_password">كلمة المرور التي أدخلتها مستخدمة بشكل شائع وغير آمنة.</string>
     <string name="password_requirement">8 أحرف أو أكثر مع حرف كبير وحرف صغير على الأقل (مثل \"Hello1234\"، \"Solyanka\").</string>
-    <string name="failed_network_alert">يبدو أنك على شبكة مقيدة بشدة تمنع Windscribe. يرجى استخدام ميزة "الاتصال الطارئ" على الشاشة الرئيسية ثم حاول التسجيل أو تسجيل الدخول مرة أخرى. إذا لم تنجح، يرجى الاتصال بنا.</string>
+    <string name="failed_network_alert">يبدو أنك على شبكة مقيدة بشدة تمنع abpardevpn. يرجى استخدام ميزة "الاتصال الطارئ" على الشاشة الرئيسية ثم حاول التسجيل أو تسجيل الدخول مرة أخرى. إذا لم تنجح، يرجى الاتصال بنا.</string>
     <string name="failed_network_title">تم اكتشاف شبكة مقيدة</string>
     <string name="fa_required_error">مطلوب رمز 2FA</string>
     <string name="fa_invalid_error">رمز 2FA غير صالح</string>
@@ -138,7 +138,7 @@
     <string name="state_auth_failed">فشلت المصادقة</string>
     <string name="state_no_network">في انتظار شبكة قابلة للاستخدام</string>
     <string name="news_feed">آخر الأخبار</string>
-    <string name="news_feed_welcome">ستجد الإعلانات والأخبار العامة المتعلقة ب Windscribe هنا. ربما حتى كعكة لذيذة ، الجميع يحب الكعكة!</string>
+    <string name="news_feed_welcome">ستجد الإعلانات والأخبار العامة المتعلقة ب abpardevpn هنا. ربما حتى كعكة لذيذة ، الجميع يحب الكعكة!</string>
     <string name="news_feed_welcome_title">مرحبا بكم في ويندسكريب</string>
     <string name="rate_the_app">معدل ويندسكريب</string>
     <string name="may_be_later">ربما في وقت لاحق</string>
@@ -208,7 +208,7 @@
     <string name="help_me">ساعدني!</string>
     <string name="logout">تسجيل الخروج</string>
     <string name="preference">التفضيلات</string>
-    <string name="logout_alert_description">هل أنت متأكد من أنك تريد تسجيل الخروج من Windscribe؟</string>
+    <string name="logout_alert_description">هل أنت متأكد من أنك تريد تسجيل الخروج من abpardevpn؟</string>
     <string name="sort_by">ترتيب الموقع</string>
     <string name="display_latency">زمن انتقال العرض</string>
     <string name="preferred_language">اللغة</string>
@@ -228,7 +228,7 @@
     <string name="apps">تطبيقات</string>
     <string name="always_on">دائما على VPN</string>
     <string name="always_on_warning">يسمح \"Always On\" VPN لنظام Android بالتحكم في اتصال VPN والتأكد من عدم وجود بيانات يمكن أن تغادر الجهاز ما لم يكن نفق VPN قيد التشغيل.</string>
-    <string name="always_on_setting">تتطلب أجهزة Android 10+ تكوين VPN قيد التشغيل الدائم لبدء تشغيل Windscribe عند تمهيد الجهاز.</string>
+    <string name="always_on_setting">تتطلب أجهزة Android 10+ تكوين VPN قيد التشغيل الدائم لبدء تشغيل abpardevpn عند تمهيد الجهاز.</string>
     <string name="forget_network">ننسى الشبكة</string>
     <string name="network_secured">المضمون</string>
     <string name="network_unsecured">غير المضمونين</string>
@@ -242,7 +242,7 @@
     <string name="auto_start_on_boot">الاتصال التلقائي عند التمهيد</string>
     <string name="enable_start_on_boot">تمكين البدء عند التمهيد</string>
     <string name="grant_permission">منح الإذن</string>
-    <string name="reason_for_location_permission">يحتاج Windscribe إلى إذن الموقع أثناء تشغيله في الخلفية من أجل جعل ميزة \"القائمة البيضاء للشبكة\" تعمل.  هذا الإذن مطلوب للوصول إلى أسماء شبكات Wifi. يتم استخدام هذا الإذن فقط لهذه الميزة بالإضافة إلى وظيفة انتحال GPS. لا تغادر بيانات موقعك جهازك ، ولا يتم استخدامها لأي شيء آخر.</string>
+    <string name="reason_for_location_permission">يحتاج abpardevpn إلى إذن الموقع أثناء تشغيله في الخلفية من أجل جعل ميزة \"القائمة البيضاء للشبكة\" تعمل.  هذا الإذن مطلوب للوصول إلى أسماء شبكات Wifi. يتم استخدام هذا الإذن فقط لهذه الميزة بالإضافة إلى وظيفة انتحال GPS. لا تغادر بيانات موقعك جهازك ، ولا يتم استخدامها لأي شيء آخر.</string>
     <string name="location_permission_for_ssid">إذن الموقع مطلوب لإعداد البروتوكولات المفضلة والاتصال التلقائي.</string>
     <string name="disclaimer">اخلاء المسؤوليه</string>
     <string name="location_permission">إذن الموقع</string>
@@ -251,7 +251,7 @@
     <string name="feature3">لا تسجيل</string>
     <string name="feature4">فتح البث</string>
     <string name="knowledge_base">معارف</string>
-    <string name="knowledge_base_description">كل ما تحتاج لمعرفته حول Windscribe.</string>
+    <string name="knowledge_base_description">كل ما تحتاج لمعرفته حول abpardevpn.</string>
     <string name="talk_to_garry">تحدث إلى غاري</string>
     <string name="talk_to_garry_description">تحتاج مساعدة؟ يمكن لـ Garry مساعدتك في معظم المشكلات، تحدّث إليه.</string>
     <string name="contact_humans">تواصل مع "البشر"</string>
@@ -358,7 +358,7 @@
     <string name="all">كل</string>
     <string name="favourite">المفضله</string>
     <string name="static_ip">IP ثابت</string>
-    <string name="disconnect_alert_no_network">تم إيقاف نفق Windscribe VPN مؤقتا بسبب عدم وجود اتصال بالشبكة - يرجى التحقق من إعدادات الشبكة</string>
+    <string name="disconnect_alert_no_network">تم إيقاف نفق abpardevpn VPN مؤقتا بسبب عدم وجود اتصال بالشبكة - يرجى التحقق من إعدادات الشبكة</string>
     <string name="node_under_construction_text">هذا الموقع تحت الصيانة. حاول مرة أخرى لاحقا أو انتقل إلى صفحة الحالة للحصول على مزيد من المعلومات. https://windscribe.com/status</string>
     <string name="load_loading">تحميل</string>
     <string name="load_nothing_found">لا شيء يمكن رؤيته هنا</string>
@@ -383,7 +383,7 @@
     <string name="preferred_protocol_description_secondary">اختر أفضل بروتوكول لهذه الشبكة. يؤدي هذا إلى تجاوز جميع إعدادات الاتصال العمومي.</string>
     <string name="location_order_description">رتب قائمة المواقع بترتيب تصاعدي للأبجدية أو الجغرافيا أو زمن الوصول.</string>
     <string name="latency_display_description">عرض زمن الوصول كأشرطة قوة الإشارة أو بالمللي ثانية.</string>
-    <string name="language_description">ترجمة Windscribe إلى اللغات المدعومة.</string>
+    <string name="language_description">ترجمة abpardevpn إلى اللغات المدعومة.</string>
     <string name="notification_stats_description">إظهار إحصائيات حركة المرور في الإشعار.</string>
     <string name="location_load_description">يعرض حِمل الموقع. كلما صغر قوس الدائرة قلّ الحِمل (الاستخدام).</string>
     <string name="haptic_feedback_description">الاستجابات المادية (الاهتزاز) لإجراءات المستخدم</string>
@@ -424,8 +424,8 @@
     <string name="protocol_change_is_not_available_for_custom_config">لا يتوفر تغيير البروتوكول للتكوينات المخصصة.</string>
     <string name="disconnect">قطع الاتصال</string>
     <string name="emergency_connect">الاتصال في حالات الطوارئ</string>
-    <string name="emergency_connect_description">لا يمكنك الوصول إلى Windscribe؟ اتصل بخوادمنا لإلغاء حظر شبكتك المقيدة.</string>
-    <string name="emergency_connected_description">أنت الآن متصل بخادم Windscribe. حاول تسجيل الدخول مرة أخرى.</string>
+    <string name="emergency_connect_description">لا يمكنك الوصول إلى abpardevpn؟ اتصل بخوادمنا لإلغاء حظر شبكتك المقيدة.</string>
+    <string name="emergency_connected_description">أنت الآن متصل بخادم abpardevpn. حاول تسجيل الدخول مرة أخرى.</string>
     <string name="current_network">الشبكة الحالية</string>
     <string name="other_networks">شبكات أخرى</string>
     <string name="required">(مطلوب)</string>
@@ -473,7 +473,7 @@
     <string name="allow_all_the_time_location_access_required">\"السماح طوال الوقت\" الوصول إلى الموقع مطلوب!</string>
     <string name="enable_location_access">تمكين الوصول إلى الموقع</string>
     <string name="location_permission_required">إذن الموقع مطلوب</string>
-    <string name="foreground_location_permission_reason">يحتاج Windscribe إلى إذن الموقع من أجل جعل ميزة \"القائمة البيضاء للشبكة\" تعمل.  هذا الإذن مطلوب للوصول إلى أسماء شبكات Wifi. يتم استخدام هذا الإذن فقط لهذه الميزة بالإضافة إلى وظيفة انتحال GPS. لا تغادر بيانات موقعك جهازك ، ولا يتم استخدامها لأي شيء آخر.</string>
+    <string name="foreground_location_permission_reason">يحتاج abpardevpn إلى إذن الموقع من أجل جعل ميزة \"القائمة البيضاء للشبكة\" تعمل.  هذا الإذن مطلوب للوصول إلى أسماء شبكات Wifi. يتم استخدام هذا الإذن فقط لهذه الميزة بالإضافة إلى وظيفة انتحال GPS. لا تغادر بيانات موقعك جهازك ، ولا يتم استخدامها لأي شيء آخر.</string>
     <string name="missing_location_permission">إذن الموقع مفقود</string>
     <string name="location_permission_is_required_to_use_this_feature_go_to_app_settings_permissions_location_and_select_allow_all_the_time">مطلوب إذن الموقع لاستخدام هذه الميزة. انتقل إلى إعدادات التطبيق &amp;gt; أذونات &amp;gt; الموقع وحدد السماح طوال الوقت.</string>
     <string name="anti_censorship">التحايل على الرقابة</string>
@@ -558,7 +558,7 @@
     <string name="confirmed_email_required">البريد الإلكتروني المؤكد مطلوب.</string>
     <string name="voucher_code_used_already">تم استخدام رمز القسيمة بالفعل.</string>
     <string name="power_whitelist_title">تعطيل تحسين البطارية</string>
-    <string name="power_whitelist_summary">للحفاظ على اتصال مستقر، يرجى إزالة Windscribe من إعدادات تحسين البطارية. هذا يضمن خدمة غير منقطعة لاتصالات IKEv2.</string>
+    <string name="power_whitelist_summary">للحفاظ على اتصال مستقر، يرجى إزالة abpardevpn من إعدادات تحسين البطارية. هذا يضمن خدمة غير منقطعة لاتصالات IKEv2.</string>
     <string name="never_aks_again_for_permission">لا تسأل مرة أخرى</string>
     <string name="slide_puzzle_piece_into_place">اسحب الصورة اليسرى إلى الفتحة على اليمين</string>
     <string name="complete_puzzle_to_continue">أكمل الأحجية للمتابعة</string>
@@ -636,7 +636,7 @@
     <string name="add_two_fa">إضافة المصادقة الثنائية</string>
     <string name="already_have_account_log_in">هل لديك حساب بالفعل؟ تسجيل الدخول</string>
     <string name="alternate">بديل</string>
-    <string name="anti_censorship_screen_description">هذه تقلل من الأداء، قم بتمكينها فقط إذا لم يتصل Windscribe بشكل طبيعي.</string>
+    <string name="anti_censorship_screen_description">هذه تقلل من الأداء، قم بتمكينها فقط إذا لم يتصل abpardevpn بشكل طبيعي.</string>
     <string name="anti_censorship_screen_title">مكافحة الرقابة</string>
     <string name="anti_censorship_settings">إعدادات مكافحة الرقابة</string>
     <string name="config_title">عنوان التكوين</string>
@@ -698,9 +698,9 @@
     <string name="notification_action_connect">اتصال</string>
     <string name="notification_action_turn_off">إيقاف التشغيل</string>
     <string name="accessibility_status_paused">مؤقّت، حركة بياناتك غير محمية</string>
-    <string name="accessibility_status_blocked">محظور، الإنترنت لديك متوقف حتى توقف Windscribe</string>
-    <string name="notification_account_banned">الحساب محظور — أوقف Windscribe لاستعادة الإنترنت</string>
-    <string name="notification_account_expired">انتهت صلاحية الحساب — أوقف Windscribe لاستعادة الإنترنت، ثم قم بالترقية</string>
+    <string name="accessibility_status_blocked">محظور، الإنترنت لديك متوقف حتى توقف abpardevpn</string>
+    <string name="notification_account_banned">الحساب محظور — أوقف abpardevpn لاستعادة الإنترنت</string>
+    <string name="notification_account_expired">انتهت صلاحية الحساب — أوقف abpardevpn لاستعادة الإنترنت، ثم قم بالترقية</string>
     <string name="notification_action_retry">إعادة المحاولة</string>
     <string name="notification_awaiting_session">في انتظار تحديث الجلسة</string>
     <string name="notification_blocked">تعذّر الاتصال — حركة البيانات محظورة</string>

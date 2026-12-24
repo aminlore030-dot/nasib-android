@@ -14,7 +14,7 @@
     <string name="small_password">Mật khẩu của bạn phải có ít nhất 8 ký tự (ví dụ \"Hello1234\", \"Solyanka\").</string>
     <string name="common_password">Mật khẩu bạn đã nhập là mật khẩu thường được sử dụng và không an toàn.</string>
     <string name="password_requirement">Từ 8 ký tự trở lên, có ít nhất một chữ hoa và một chữ thường (ví dụ \"Hello1234\", \"Solyanka\").</string>
-    <string name="failed_network_alert">Có vẻ như bạn đang ở trong một mạng rất hạn chế đang chặn Windscribe. Vui lòng sử dụng tính năng "Kết nối khẩn cấp" trên màn hình chính và sau đó thử đăng ký hoặc đăng nhập lại. Nếu không thành công, vui lòng liên hệ với chúng tôi.</string>
+    <string name="failed_network_alert">Có vẻ như bạn đang ở trong một mạng rất hạn chế đang chặn abpardevpn. Vui lòng sử dụng tính năng "Kết nối khẩn cấp" trên màn hình chính và sau đó thử đăng ký hoặc đăng nhập lại. Nếu không thành công, vui lòng liên hệ với chúng tôi.</string>
     <string name="failed_network_title">Phát hiện mạng hạn chế</string>
     <string name="fa_required_error">Mã 2FA là bắt buộc</string>
     <string name="fa_invalid_error">Mã 2FA không hợp lệ</string>
@@ -138,7 +138,7 @@
     <string name="state_auth_failed">Xác thực không thành công</string>
     <string name="state_no_network">Đang chờ mạng có thể sử dụng</string>
     <string name="news_feed">Bảng tin</string>
-    <string name="news_feed_welcome">Bạn sẽ tìm thấy các thông báo và tin tức chung liên quan đến Windscribe tại đây. Có lẽ ngay cả bánh ngon, Mọi người đều thích bánh!</string>
+    <string name="news_feed_welcome">Bạn sẽ tìm thấy các thông báo và tin tức chung liên quan đến abpardevpn tại đây. Có lẽ ngay cả bánh ngon, Mọi người đều thích bánh!</string>
     <string name="news_feed_welcome_title">CHÀO MỪNG BẠN ĐẾN VỚI WINDSCRIBE</string>
     <string name="rate_the_app">Đánh giá Windscribe</string>
     <string name="may_be_later">Có lẽ sau này</string>
@@ -208,7 +208,7 @@
     <string name="help_me">Giúp tôi với!</string>
     <string name="logout">Đăng xuất</string>
     <string name="preference">Sở thích</string>
-    <string name="logout_alert_description">Bạn có chắc chắn muốn đăng xuất khỏi Windscribe không?</string>
+    <string name="logout_alert_description">Bạn có chắc chắn muốn đăng xuất khỏi abpardevpn không?</string>
     <string name="sort_by">Thứ tự địa điểm</string>
     <string name="display_latency">Độ trễ hiển thị</string>
     <string name="preferred_language">Ngôn ngữ</string>
@@ -228,7 +228,7 @@
     <string name="apps">Ứng dụng</string>
     <string name="always_on">Luôn bật VPN</string>
     <string name="always_on_warning">VPN \"Luôn bật\" cho phép Android kiểm soát kết nối VPN và đảm bảo rằng không có dữ liệu nào có thể rời khỏi thiết bị trừ khi đường hầm VPN hoạt động.</string>
-    <string name="always_on_setting">Các thiết bị Android 10+ yêu cầu Always-On VPN được định cấu hình để Windscribe khởi động khi khởi động thiết bị.</string>
+    <string name="always_on_setting">Các thiết bị Android 10+ yêu cầu Always-On VPN được định cấu hình để abpardevpn khởi động khi khởi động thiết bị.</string>
     <string name="forget_network">Quên mạng</string>
     <string name="network_secured">Bảo đảm</string>
     <string name="network_unsecured">Không được bảo mật</string>
@@ -242,7 +242,7 @@
     <string name="auto_start_on_boot">Tự động kết nối khi khởi động</string>
     <string name="enable_start_on_boot">Bật Bắt đầu khi khởi động</string>
     <string name="grant_permission">Cấp phép</string>
-    <string name="reason_for_location_permission">Windscribe cần quyền truy cập vị trí trong khi nó đang chạy trong nền để làm cho tính năng \"Network Whitelist\" hoạt động.  Quyền này là bắt buộc để truy cập tên mạng Wifi. Quyền này chỉ được sử dụng cho tính năng này cũng như chức năng giả mạo GPS. Dữ liệu vị trí của bạn không rời khỏi thiết bị của bạn và không được sử dụng cho bất kỳ mục đích nào khác.</string>
+    <string name="reason_for_location_permission">abpardevpn cần quyền truy cập vị trí trong khi nó đang chạy trong nền để làm cho tính năng \"Network Whitelist\" hoạt động.  Quyền này là bắt buộc để truy cập tên mạng Wifi. Quyền này chỉ được sử dụng cho tính năng này cũng như chức năng giả mạo GPS. Dữ liệu vị trí của bạn không rời khỏi thiết bị của bạn và không được sử dụng cho bất kỳ mục đích nào khác.</string>
     <string name="location_permission_for_ssid">Cần có quyền truy cập vị trí để thiết lập các giao thức ưa thích và tự động kết nối.</string>
     <string name="disclaimer">Tuyên bố Miễn trừ trách nhiệm</string>
     <string name="location_permission">Quyền truy cập thông tin vị trí</string>
@@ -251,7 +251,7 @@
     <string name="feature3">Không ghi nhật ký</string>
     <string name="feature4">Mở khóa phát trực tuyến</string>
     <string name="knowledge_base">Cơ sở tri thức</string>
-    <string name="knowledge_base_description">Tất cả những gì bạn cần biết về Windscribe.</string>
+    <string name="knowledge_base_description">Tất cả những gì bạn cần biết về abpardevpn.</string>
     <string name="talk_to_garry">Nói chuyện với Garry</string>
     <string name="talk_to_garry_description">Cần trợ giúp? Garry có thể giúp bạn với hầu hết vấn đề, hãy trò chuyện với anh ấy.</string>
     <string name="contact_humans">Liên hệ với \"con người\"</string>
@@ -358,7 +358,7 @@
     <string name="all">Tất cả</string>
     <string name="favourite">Yêu thích</string>
     <string name="static_ip">IP tĩnh</string>
-    <string name="disconnect_alert_no_network">Đường hầm Windscribe VPN bị tạm dừng do không có kết nối mạng - vui lòng kiểm tra cài đặt mạng của bạn</string>
+    <string name="disconnect_alert_no_network">Đường hầm abpardevpn VPN bị tạm dừng do không có kết nối mạng - vui lòng kiểm tra cài đặt mạng của bạn</string>
     <string name="node_under_construction_text">Vị trí này đang được bảo trì. Hãy thử lại sau hoặc truy cập trang Trạng thái của chúng tôi để biết thêm thông tin. https://windscribe.com/status</string>
     <string name="load_loading">Tải</string>
     <string name="load_nothing_found">Không có gì để xem ở đây</string>
@@ -383,7 +383,7 @@ Vị trí được chọn cuối cùng.</string>
     <string name="preferred_protocol_description_secondary">Chọn giao thức tốt nhất cho mạng này. Thao tác này sẽ ghi đè tất cả cài đặt kết nối chung.</string>
     <string name="location_order_description">Sắp xếp danh sách vị trí theo thứ tự tăng dần của bảng chữ cái, địa lý hoặc độ trễ.</string>
     <string name="latency_display_description">Hiển thị độ trễ dưới dạng thanh cường độ tín hiệu hoặc tính bằng mili giây.</string>
-    <string name="language_description">Bản địa hóa Windscribe sang các ngôn ngữ được hỗ trợ.</string>
+    <string name="language_description">Bản địa hóa abpardevpn sang các ngôn ngữ được hỗ trợ.</string>
     <string name="notification_stats_description">Hiển thị số liệu thống kê lưu lượng truy cập trong thông báo.</string>
     <string name="location_load_description">Hiển thị mức tải của một vị trí. Cung tròn càng nhỏ thì mức tải (mức sử dụng) càng thấp.</string>
     <string name="haptic_feedback_description">Phản ứng vật lý (Rung) đối với hành động của người dùng</string>
@@ -424,8 +424,8 @@ Vị trí được chọn cuối cùng.</string>
     <string name="protocol_change_is_not_available_for_custom_config">Thay đổi giao thức không có sẵn cho Cấu hình tùy chỉnh.</string>
     <string name="disconnect">Ngắt kết nối</string>
     <string name="emergency_connect">Kết nối khẩn cấp</string>
-    <string name="emergency_connect_description">Không thể truy cập Windscribe? Kết nối với máy chủ của chúng tôi để bỏ chặn mạng hạn chế của bạn.</string>
-    <string name="emergency_connected_description">Bây giờ bạn đã kết nối với máy chủ Windscribe. Thử đăng nhập lại.</string>
+    <string name="emergency_connect_description">Không thể truy cập abpardevpn? Kết nối với máy chủ của chúng tôi để bỏ chặn mạng hạn chế của bạn.</string>
+    <string name="emergency_connected_description">Bây giờ bạn đã kết nối với máy chủ abpardevpn. Thử đăng nhập lại.</string>
     <string name="current_network">MẠNG HIỆN TẠI</string>
     <string name="other_networks">CÁC MẠNG KHÁC</string>
     <string name="required">(Bắt buộc)</string>
@@ -473,7 +473,7 @@ Vị trí được chọn cuối cùng.</string>
     <string name="allow_all_the_time_location_access_required">Yêu cầu truy cập vị trí \"Cho phép mọi lúc\"!</string>
     <string name="enable_location_access">Bật quyền truy cập thông tin vị trí</string>
     <string name="location_permission_required">Yêu cầu quyền truy cập thông tin vị trí</string>
-    <string name="foreground_location_permission_reason">Windscribe cần quyền truy cập vị trí để làm cho tính năng \"Network Whitelist\" hoạt động.  Quyền này là bắt buộc để truy cập tên mạng Wifi. Quyền này chỉ được sử dụng cho tính năng này cũng như chức năng giả mạo GPS. Dữ liệu vị trí của bạn không rời khỏi thiết bị của bạn và không được sử dụng cho bất kỳ mục đích nào khác.</string>
+    <string name="foreground_location_permission_reason">abpardevpn cần quyền truy cập vị trí để làm cho tính năng \"Network Whitelist\" hoạt động.  Quyền này là bắt buộc để truy cập tên mạng Wifi. Quyền này chỉ được sử dụng cho tính năng này cũng như chức năng giả mạo GPS. Dữ liệu vị trí của bạn không rời khỏi thiết bị của bạn và không được sử dụng cho bất kỳ mục đích nào khác.</string>
     <string name="missing_location_permission">Thiếu quyền truy cập thông tin vị trí</string>
     <string name="location_permission_is_required_to_use_this_feature_go_to_app_settings_permissions_location_and_select_allow_all_the_time">Cần có quyền truy cập vị trí để sử dụng tính năng này. Đi tới cài đặt ứng dụng &amp;gt; Quyền &amp;gt; Vị trí và chọn Cho phép mọi lúc.</string>
     <string name="anti_censorship">Phá vỡ kiểm duyệt</string>
@@ -558,7 +558,7 @@ Vị trí được chọn cuối cùng.</string>
     <string name="confirmed_email_required">Yêu cầu email đã được xác nhận.</string>
     <string name="voucher_code_used_already">Mã phiếu giảm giá đã được sử dụng.</string>
     <string name="power_whitelist_title">Tắt tối ưu hóa pin</string>
-    <string name="power_whitelist_summary">Để duy trì kết nối ổn định, vui lòng loại bỏ Windscribe khỏi cài đặt tối ưu hóa pin. Điều này đảm bảo dịch vụ không bị gián đoạn cho các kết nối IKEv2.</string>
+    <string name="power_whitelist_summary">Để duy trì kết nối ổn định, vui lòng loại bỏ abpardevpn khỏi cài đặt tối ưu hóa pin. Điều này đảm bảo dịch vụ không bị gián đoạn cho các kết nối IKEv2.</string>
     <string name="never_aks_again_for_permission">Không hỏi lại</string>
     <string name="slide_puzzle_piece_into_place">Trượt hình bên trái vào ô trống bên phải</string>
     <string name="complete_puzzle_to_continue">Hoàn thành câu đố để tiếp tục</string>
@@ -636,7 +636,7 @@ Dữ liệu vị trí của bạn vẫn ở trên thiết bị của bạn và c
     <string name="add_two_fa">Thêm 2FA</string>
     <string name="already_have_account_log_in">Đã có tài khoản? Đăng nhập</string>
     <string name="alternate">Thay thế</string>
-    <string name="anti_censorship_screen_description">Những cài đặt này làm giảm hiệu suất, chỉ bật khi Windscribe không kết nối bình thường.</string>
+    <string name="anti_censorship_screen_description">Những cài đặt này làm giảm hiệu suất, chỉ bật khi abpardevpn không kết nối bình thường.</string>
     <string name="anti_censorship_screen_title">Chống kiểm duyệt</string>
     <string name="anti_censorship_settings">Cài đặt chống kiểm duyệt</string>
     <string name="config_title">Tiêu đề cấu hình</string>
@@ -698,9 +698,9 @@ Dữ liệu vị trí của bạn vẫn ở trên thiết bị của bạn và c
     <string name="notification_action_connect">Kết nối</string>
     <string name="notification_action_turn_off">Tắt</string>
     <string name="accessibility_status_paused">Đã tạm dừng, lưu lượng của bạn không được bảo vệ</string>
-    <string name="accessibility_status_blocked">Đã chặn, Internet của bạn bị tắt cho đến khi bạn tắt Windscribe</string>
-    <string name="notification_account_banned">Tài khoản bị cấm — tắt Windscribe để khôi phục Internet</string>
-    <string name="notification_account_expired">Tài khoản đã hết hạn — tắt Windscribe để khôi phục Internet, rồi nâng cấp</string>
+    <string name="accessibility_status_blocked">Đã chặn, Internet của bạn bị tắt cho đến khi bạn tắt abpardevpn</string>
+    <string name="notification_account_banned">Tài khoản bị cấm — tắt abpardevpn để khôi phục Internet</string>
+    <string name="notification_account_expired">Tài khoản đã hết hạn — tắt abpardevpn để khôi phục Internet, rồi nâng cấp</string>
     <string name="notification_action_retry">Thử lại</string>
     <string name="notification_awaiting_session">Đang chờ cập nhật phiên</string>
     <string name="notification_blocked">Không thể kết nối — lưu lượng đang bị chặn</string>

@@ -14,7 +14,7 @@
     <string name="small_password">আপনার পাসওয়ার্ড অন্তত ৮ অক্ষরের হতে হবে (যেমন \"Hello1234\", \"Solyanka\")।</string>
     <string name="common_password">প্রবেশ করানো পাসওয়ার্ডটি সাধারণ এবং অনিরাপদ।.</string>
     <string name="password_requirement">৮ বা তার বেশি অক্ষর, অন্তত একটি বড় হাতের ও একটি ছোট হাতের অক্ষরসহ (যেমন \"Hello1234\", \"Solyanka\")।</string>
-    <string name="failed_network_alert">আপনার মনে হচ্ছে আপনি একটি অত্যন্ত সীমাবদ্ধ নেটওয়ার্কে আছেন যা Windscribe কে ব্লক করছে। দয়া করে প্রধান স্ক্রিনে "এমার্জেন্সি কানেক্ট" ফিচারটি ব্যবহার করুন এবং তারপর আবার সাইন আপ বা লগইন করার চেষ্টা করুন। আপনি সফল না হলে, আমাদের সাথে যোগাযোগ করুন।</string>
+    <string name="failed_network_alert">আপনার মনে হচ্ছে আপনি একটি অত্যন্ত সীমাবদ্ধ নেটওয়ার্কে আছেন যা abpardevpn কে ব্লক করছে। দয়া করে প্রধান স্ক্রিনে "এমার্জেন্সি কানেক্ট" ফিচারটি ব্যবহার করুন এবং তারপর আবার সাইন আপ বা লগইন করার চেষ্টা করুন। আপনি সফল না হলে, আমাদের সাথে যোগাযোগ করুন।</string>
     <string name="failed_network_title">সীমাবদ্ধ নেটওয়ার্ক সনাক্ত করা হয়েছে</string>
     <string name="fa_required_error">২FA কোড প্রয়োজন</string>
     <string name="fa_invalid_error">২FA কোড অবৈধ</string>
@@ -138,7 +138,7 @@
     <string name="state_auth_failed">প্রমাণীকরণ ব্যর্থ হয়েছে</string>
     <string name="state_no_network">ব্যবহারযোগ্য নেটওয়ার্কের জন্য অপেক্ষা করা হচ্ছে</string>
     <string name="news_feed">ঘটনাচক্র</string>
-    <string name="news_feed_welcome">আপনি এখানে ঘোষণা এবং সাধারণ Windscribe সংক্রান্ত খবর পাবেন। হয়তো মজাদার কেকও থাকতে পারে, সবাই কেক পছন্দ করে!</string>
+    <string name="news_feed_welcome">আপনি এখানে ঘোষণা এবং সাধারণ abpardevpn সংক্রান্ত খবর পাবেন। হয়তো মজাদার কেকও থাকতে পারে, সবাই কেক পছন্দ করে!</string>
     <string name="news_feed_welcome_title">WINDSCRIBE এ স্বাগতম</string>
     <string name="rate_the_app">Windscribe কে রেটিং দিন</string>
     <string name="may_be_later">হয়তো পরে</string>
@@ -208,7 +208,7 @@
     <string name="help_me">সাহায্য করুন!</string>
     <string name="logout">লগ আউট</string>
     <string name="preference">পছন্দসমূহ</string>
-    <string name="logout_alert_description">আপনি কি নিশ্চিত যে আপনি Windscribe থেকে লগ আউট করতে চান?</string>
+    <string name="logout_alert_description">আপনি কি নিশ্চিত যে আপনি abpardevpn থেকে লগ আউট করতে চান?</string>
     <string name="sort_by">স্থানের ক্রম</string>
     <string name="display_latency">লেটেন্সি প্রদর্শন</string>
     <string name="preferred_language">ভাষা</string>
@@ -228,7 +228,7 @@
     <string name="apps">অ্যাপস</string>
     <string name="always_on">সর্বদা চালু VPN</string>
     <string name="always_on_warning">\"সর্বদা চালু\" VPN অ্যান্ড্রয়েডকে VPN সংযোগ নিয়ন্ত্রণ করতে দেয় এবং নিশ্চিত করে যে VPN টানেল চালু না হলে ডিভাইস থেকে কোনো ডেটা প্রেরণ  না হয়।</string>
-    <string name="always_on_setting">Android 10+ ডিভাইসগুলিতে Windscribe ডিভাইস বুটের সময় চালু করতে সর্বদা-চালু VPN কনফিগার করা প্রয়োজন।</string>
+    <string name="always_on_setting">Android 10+ ডিভাইসগুলিতে abpardevpn ডিভাইস বুটের সময় চালু করতে সর্বদা-চালু VPN কনফিগার করা প্রয়োজন।</string>
     <string name="forget_network">নেটওয়ার্ক ভুলে যান</string>
     <string name="network_secured">নিরাপদ</string>
     <string name="network_unsecured">অনিরাপদ</string>
@@ -242,7 +242,7 @@
     <string name="auto_start_on_boot">বুটের সময় স্বয়ংক্রিয়-সংযোগ</string>
     <string name="enable_start_on_boot">বুটের সময় শুরু করার বিকল্প সক্রিয় করুন</string>
     <string name="grant_permission">অনুমতি দিন</string>
-    <string name="reason_for_location_permission">Windscribe ব্যাকগ্রউন্ডে চলাকালীন \"নেটওয়ার্ক হোয়াইটলিস্ট\" বৈশিষ্ট্য কাজ করাতে লোকেশন অনুমতির প্রয়োজন। এই অনুমতি Wi-Fi নেটওয়ার্কের নাম অ্যাক্সেস করার জন্য প্রয়োজন। এই অনুমতি কেবল এই বৈশিষ্ট্য এবং GPS  ঠকানো বৈশিষ্ট্যের জন্য ব্যবহৃত হয়। আপনার লোকেশনের ডেটা আপনার ডিভাইস ছাড়ে না এবং অন্য কিছুর জন্য ব্যবহৃত হয় না।</string>
+    <string name="reason_for_location_permission">abpardevpn ব্যাকগ্রউন্ডে চলাকালীন \"নেটওয়ার্ক হোয়াইটলিস্ট\" বৈশিষ্ট্য কাজ করাতে লোকেশন অনুমতির প্রয়োজন। এই অনুমতি Wi-Fi নেটওয়ার্কের নাম অ্যাক্সেস করার জন্য প্রয়োজন। এই অনুমতি কেবল এই বৈশিষ্ট্য এবং GPS  ঠকানো বৈশিষ্ট্যের জন্য ব্যবহৃত হয়। আপনার লোকেশনের ডেটা আপনার ডিভাইস ছাড়ে না এবং অন্য কিছুর জন্য ব্যবহৃত হয় না।</string>
     <string name="location_permission_for_ssid">প্রিফার্ড প্রোটোকল এবং স্বয়ংক্রিয় সংযোগ সেটআপের জন্য লোকেশন অনুমতি প্রয়োজন।</string>
     <string name="disclaimer">দাবিত্যাগ</string>
     <string name="location_permission">লোকেশন অনুমতি</string>
@@ -251,7 +251,7 @@
     <string name="feature3">কোনো লগিং নেই</string>
     <string name="feature4">স্ট্রিমিং আনলক করুন</string>
     <string name="knowledge_base">জ্ঞানভাণ্ডার</string>
-    <string name="knowledge_base_description">Windscribe সম্পর্কে আপনার যা জানা প্রয়োজন।</string>
+    <string name="knowledge_base_description">abpardevpn সম্পর্কে আপনার যা জানা প্রয়োজন।</string>
     <string name="talk_to_garry">Garry-র সাথে কথা বলুন</string>
     <string name="talk_to_garry_description">সাহায্য দরকার? Garry বেশিরভাগ সমস্যায় আপনাকে সাহায্য করতে পারে, তার সঙ্গে কথা বলুন।</string>
     <string name="contact_humans">"মানুষের" সাথে যোগাযোগ করুন</string>
@@ -358,7 +358,7 @@
     <string name="all">সব</string>
     <string name="favourite">প্রিয়</string>
     <string name="static_ip">স্ট্যাটিক IP</string>
-    <string name="disconnect_alert_no_network">Windscribe VPN টানেল নেটওয়ার্ক সংযোগের অভাবে স্থগিত আছে - দয়া করে আপনার নেটওয়ার্ক সেটিংস চেক করুন</string>
+    <string name="disconnect_alert_no_network">abpardevpn VPN টানেল নেটওয়ার্ক সংযোগের অভাবে স্থগিত আছে - দয়া করে আপনার নেটওয়ার্ক সেটিংস চেক করুন</string>
     <string name="node_under_construction_text">এই স্থানটি মেরামতের অধীনে। পরে আবার চেষ্টা করুন অথবা আরও তথ্যের জন্য আমাদের স্ট্যাটাস পৃষ্ঠা দেখুন https://windscribe.com/status</string>
     <string name="load_loading">লোড হচ্ছে</string>
     <string name="load_nothing_found">এখানে দেখার মতো কিছু নেই</string>
@@ -382,7 +382,7 @@
     <string name="preferred_protocol_description_secondary">এই নেটওয়ার্কের জন্য সেরা প্রোটোকল নির্বাচন করুন। এটি সমস্ত বৈশ্বিক সংযোগ সেটিংস ওভাররাইড করবে।</string>
     <string name="location_order_description">স্থানের তালিকাটি বর্ণমালা, ভূগোল, বা লেটেন্সির আরোহণক্রমে সাজান।</string>
     <string name="latency_display_description">লেটেন্সি সিগন্যাল শক্তি বার বা মিলিসেকেন্ডে প্রদর্শন করুন।</string>
-    <string name="language_description">Windscribe কে সমর্থিত ভাষায় স্থানীয়করণ করুন।</string>
+    <string name="language_description">abpardevpn কে সমর্থিত ভাষায় স্থানীয়করণ করুন।</string>
     <string name="notification_stats_description">বিজ্ঞপ্তিতে ট্রাফিক পরিসংখ্যান দেখান।</string>
     <string name="location_load_description">একটি লোকেশনের লোড দেখায়। বৃত্তচাপ যত ছোট, লোড (ব্যবহার) তত কম।</string>
     <string name="haptic_feedback_description">ব্যবহারকারীর ক্রিয়াকলাপে শারীরিক প্রতিক্রিয়া (ভাইব্রেশন)</string>
@@ -423,8 +423,8 @@
     <string name="protocol_change_is_not_available_for_custom_config">কাস্টম কনফিগের জন্য প্রোটোকল পরিবর্তন উপলব্ধ নয়।</string>
     <string name="disconnect">সংযোগ বিচ্ছিন্ন করুন</string>
     <string name="emergency_connect">জরুরি সংযোগ</string>
-    <string name="emergency_connect_description">Windscribe অ্যাক্সেস করতে পারছেন না? আপনার সীমাবদ্ধ নেটওয়ার্ক আনব্লক করতে আমাদের সার্ভারে সংযোগ করুন।</string>
-    <string name="emergency_connected_description">আপনি এখন Windscribe সার্ভারে সংযুক্ত। পুনরায় লগইন চেষ্টা করুন।</string>
+    <string name="emergency_connect_description">abpardevpn অ্যাক্সেস করতে পারছেন না? আপনার সীমাবদ্ধ নেটওয়ার্ক আনব্লক করতে আমাদের সার্ভারে সংযোগ করুন।</string>
+    <string name="emergency_connected_description">আপনি এখন abpardevpn সার্ভারে সংযুক্ত। পুনরায় লগইন চেষ্টা করুন।</string>
     <string name="current_network">বর্তমান নেটওয়ার্ক</string>
     <string name="other_networks">অন্যান্য নেটওয়ার্ক</string>
     <string name="required">(প্রয়োজনীয়)</string>
@@ -472,7 +472,7 @@
     <string name="allow_all_the_time_location_access_required">“সব সময় অনুমতি দিন” লোকেশন অ্যাক্সেস প্রয়োজন!</string>
     <string name="enable_location_access">লোকেশন অ্যাক্সেস সক্রিয় করুন</string>
     <string name="location_permission_required">লোকেশন  অনুমতি প্রয়োজন</string>
-    <string name="foreground_location_permission_reason">নেটওয়ার্ক হোয়াইটলিস্ট\" ফিচার কাজ করার জন্য Windscribe-এর লোকেশন অনুমতি প্রয়োজন। এই অনুমতি ওয়াইফাই নেটওয়ার্কের নাম অ্যাক্সেস করার জন্য প্রয়োজন। এই অনুমতি শুধুমাত্র এই বৈশিষ্ট্য এবং GPS ঠকানো কার্যকারিতার জন্য ব্যবহার করা হয়। আপনার লোকেশন তথ্য আপনার ডিভাইস থেকে বের হয় না, এবং অন্য কোনো কাজে ব্যবহার হয় না।</string>
+    <string name="foreground_location_permission_reason">নেটওয়ার্ক হোয়াইটলিস্ট\" ফিচার কাজ করার জন্য abpardevpn-এর লোকেশন অনুমতি প্রয়োজন। এই অনুমতি ওয়াইফাই নেটওয়ার্কের নাম অ্যাক্সেস করার জন্য প্রয়োজন। এই অনুমতি শুধুমাত্র এই বৈশিষ্ট্য এবং GPS ঠকানো কার্যকারিতার জন্য ব্যবহার করা হয়। আপনার লোকেশন তথ্য আপনার ডিভাইস থেকে বের হয় না, এবং অন্য কোনো কাজে ব্যবহার হয় না।</string>
     <string name="missing_location_permission">লোকেশন অনুমতি অনুপস্থিত</string>
     <string name="location_permission_is_required_to_use_this_feature_go_to_app_settings_permissions_location_and_select_allow_all_the_time">এই ফিচার ব্যবহারের জন্য লোকেশন অনুমতি প্রয়োজন। অ্যাপ সেটিংসে যান &gt; অনুমতি &gt; লোকেশন এবং সব সময় অনুমতি দিন নির্বাচন করুন।</string>
     <string name="anti_censorship">সেন্সরশিপ এড়িয়ে চলুন</string>
@@ -555,7 +555,7 @@
     <string name="confirmed_email_required">নিশ্চিত ইমেইল প্রয়োজন।</string>
     <string name="voucher_code_used_already">ভাউচার কোড ইতিমধ্যে ব্যবহার করা হয়েছে।</string>
     <string name="power_whitelist_title">ব্যাটারি অপ্টিমাইজেশন নিষ্ক্রিয় করুন</string>
-    <string name="power_whitelist_summary">একটি স্থিতিশীল সংযোগ বজায় রাখতে, দয়া করে ব্যাটারি অপ্টিমাইজেশন সেটিংস থেকে Windscribe সরান। এটি IKEv2 সংযোগের জন্য নিরবচ্ছিন্ন সেবা নিশ্চিত করে।</string>
+    <string name="power_whitelist_summary">একটি স্থিতিশীল সংযোগ বজায় রাখতে, দয়া করে ব্যাটারি অপ্টিমাইজেশন সেটিংস থেকে abpardevpn সরান। এটি IKEv2 সংযোগের জন্য নিরবচ্ছিন্ন সেবা নিশ্চিত করে।</string>
     <string name="never_aks_again_for_permission">আবার জিজ্ঞাসা করবেন না</string>
     <string name="slide_puzzle_piece_into_place">বাঁ দিকের ছবিটি ডান দিকের ফাঁকা জায়গায় সরান</string>
     <string name="complete_puzzle_to_continue">চালিয়ে যেতে ধাঁধা সম্পূর্ণ করুন</string>
@@ -635,7 +635,7 @@
     <string name="add_two_fa">2FA যোগ করুন</string>
     <string name="already_have_account_log_in">ইতিমধ্যে একটি অ্যাকাউন্ট আছে? লগ ইন করুন</string>
     <string name="alternate">বিকল্প</string>
-    <string name="anti_censorship_screen_description">এগুলি কর্মক্ষমতা হ্রাস করে, শুধুমাত্র Windscribe স্বাভাবিকভাবে সংযোগ না করলে সক্ষম করুন।</string>
+    <string name="anti_censorship_screen_description">এগুলি কর্মক্ষমতা হ্রাস করে, শুধুমাত্র abpardevpn স্বাভাবিকভাবে সংযোগ না করলে সক্ষম করুন।</string>
     <string name="anti_censorship_screen_title">সেন্সরশিপ বিরোধী</string>
     <string name="anti_censorship_settings">সেন্সরশিপ বিরোধী সেটিংস</string>
     <string name="config_title">কনফিগ শিরোনাম</string>
@@ -697,9 +697,9 @@
     <string name="notification_action_connect">সংযোগ করুন</string>
     <string name="notification_action_turn_off">বন্ধ করুন</string>
     <string name="accessibility_status_paused">বিরতি দেওয়া হয়েছে, আপনার ট্রাফিক সুরক্ষিত নয়</string>
-    <string name="accessibility_status_blocked">অবরুদ্ধ, আপনি Windscribe বন্ধ না করা পর্যন্ত আপনার ইন্টারনেট বন্ধ থাকবে</string>
-    <string name="notification_account_banned">অ্যাকাউন্ট নিষিদ্ধ — ইন্টারনেট ফিরিয়ে আনতে Windscribe বন্ধ করুন</string>
-    <string name="notification_account_expired">অ্যাকাউন্টের মেয়াদ শেষ — ইন্টারনেট ফিরিয়ে আনতে Windscribe বন্ধ করুন, তারপর আপগ্রেড করুন</string>
+    <string name="accessibility_status_blocked">অবরুদ্ধ, আপনি abpardevpn বন্ধ না করা পর্যন্ত আপনার ইন্টারনেট বন্ধ থাকবে</string>
+    <string name="notification_account_banned">অ্যাকাউন্ট নিষিদ্ধ — ইন্টারনেট ফিরিয়ে আনতে abpardevpn বন্ধ করুন</string>
+    <string name="notification_account_expired">অ্যাকাউন্টের মেয়াদ শেষ — ইন্টারনেট ফিরিয়ে আনতে abpardevpn বন্ধ করুন, তারপর আপগ্রেড করুন</string>
     <string name="notification_action_retry">আবার চেষ্টা করুন</string>
     <string name="notification_awaiting_session">সেশন আপডেটের অপেক্ষায়</string>
     <string name="notification_blocked">সংযোগ করা যায়নি — ট্রাফিক অবরুদ্ধ</string>

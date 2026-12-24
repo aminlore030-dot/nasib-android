@@ -14,7 +14,7 @@
     <string name="small_password">Ваш пароль должен содержать не менее 8 символов (например, "Hello1234", "Solyanka").</string>
     <string name="common_password">Введенный вами пароль часто используется и не является безопасным.</string>
     <string name="password_requirement">8 или более символов, с прописным и строчным регистром(например, "Hello1234", "Solyanka").</string>
-    <string name="failed_network_alert">Похоже, вы находитесь в сети с высокими ограничениями, которая блокирует Windscribe. Пожалуйста, используйте функцию «Аварийное подключение» на главном экране, а затем попробуйте снова зарегистрироваться или войти в систему. Если это не удастся, свяжитесь с нами.</string>
+    <string name="failed_network_alert">Похоже, вы находитесь в сети с высокими ограничениями, которая блокирует abpardevpn. Пожалуйста, используйте функцию «Аварийное подключение» на главном экране, а затем попробуйте снова зарегистрироваться или войти в систему. Если это не удастся, свяжитесь с нами.</string>
     <string name="failed_network_title">Ограниченная сеть обнаружена</string>
     <string name="fa_required_error">Требуется код 2FA</string>
     <string name="fa_invalid_error">Неверный код 2FA</string>
@@ -138,7 +138,7 @@
     <string name="state_auth_failed">Ошибка аутентификации</string>
     <string name="state_no_network">В ожидании сети</string>
     <string name="news_feed">Лента новостей</string>
-    <string name="news_feed_welcome">Здесь вы найдете объявления и общие новости, связанные с Windscribe. Возможно, даже вкусный торт. Все любят торт!</string>
+    <string name="news_feed_welcome">Здесь вы найдете объявления и общие новости, связанные с abpardevpn. Возможно, даже вкусный торт. Все любят торт!</string>
     <string name="news_feed_welcome_title">ДОБРО ПОЖАЛОВАТЬ В WINDSCRIBE</string>
     <string name="rate_the_app">Оцените Windscribe</string>
     <string name="may_be_later">Может позже</string>
@@ -209,7 +209,7 @@
     <string name="help_me">Справка</string>
     <string name="logout">Выйти из учётной записи</string>
     <string name="preference">Настройки</string>
-    <string name="logout_alert_description">Вы действительно хотите выйти из Windscribe?</string>
+    <string name="logout_alert_description">Вы действительно хотите выйти из abpardevpn?</string>
     <string name="sort_by">Сортировка локаций</string>
     <string name="display_latency">Отображение задержки</string>
     <string name="preferred_language">Язык</string>
@@ -229,7 +229,7 @@
     <string name="apps">ПРИЛОЖЕНИЯ</string>
     <string name="always_on">Всегда включённый VPN</string>
     <string name="always_on_warning">Функция \"Always On\" позволяет Android контролировать VPN-соединение и гарантировать, что никакие данные не смогут утечь, если VPN-туннель не запущен.</string>
-    <string name="always_on_setting">Для устройств Android 10+ требуется настроить Always-On VPN, чтобы Windscribe запускался при загрузке устройства.</string>
+    <string name="always_on_setting">Для устройств Android 10+ требуется настроить Always-On VPN, чтобы abpardevpn запускался при загрузке устройства.</string>
     <string name="forget_network">Забыть сеть</string>
     <string name="network_secured">Защищена</string>
     <string name="network_unsecured">Не защищена</string>
@@ -243,7 +243,7 @@
     <string name="auto_start_on_boot">Автоподключение при загрузке</string>
     <string name="enable_start_on_boot">Включить запуск при загрузке</string>
     <string name="grant_permission">Предоставить разрешение</string>
-    <string name="reason_for_location_permission">Windscribe требуется разрешение на определение местоположения, пока он работает в фоновом режиме, чтобы функция «Белый список сети» работала.  Это разрешение требуется для доступа к именам сетей Wi-Fi. Это разрешение используется исключительно для этой функции, а также для функции подмены GPS. Данные о вашем местоположении не покидают ваше устройство и не используются ни для чего другого.</string>
+    <string name="reason_for_location_permission">abpardevpn требуется разрешение на определение местоположения, пока он работает в фоновом режиме, чтобы функция «Белый список сети» работала.  Это разрешение требуется для доступа к именам сетей Wi-Fi. Это разрешение используется исключительно для этой функции, а также для функции подмены GPS. Данные о вашем местоположении не покидают ваше устройство и не используются ни для чего другого.</string>
     <string name="location_permission_for_ssid">Разрешение на определение местоположения, необходимое для настройки предпочтительных протоколов и автоматического подключения.</string>
     <string name="disclaimer">Отказ от ответственности</string>
     <string name="location_permission">Разрешение на определение местоположения</string>
@@ -252,7 +252,7 @@
     <string name="feature3">Без ведения журнала</string>
     <string name="feature4">Разблокировка стриминг-сервисов</string>
     <string name="knowledge_base">База знаний</string>
-    <string name="knowledge_base_description">Все, что вам нужно знать о Windscribe.</string>
+    <string name="knowledge_base_description">Все, что вам нужно знать о abpardevpn.</string>
     <string name="talk_to_garry">Поговорите с Гарри</string>
     <string name="talk_to_garry_description">Нужна помощь? Garry поможет с большинством вопросов — обратитесь к нему.</string>
     <string name="contact_humans">Связаться с «людьми»</string>
@@ -359,7 +359,7 @@
     <string name="all">Все</string>
     <string name="favourite">Любимый</string>
     <string name="static_ip">Статический IP-адрес</string>
-    <string name="disconnect_alert_no_network">VPN-туннель Windscribe приостановлен из-за отсутствия подключения к сети - пожалуйста, проверьте настройки сети</string>
+    <string name="disconnect_alert_no_network">VPN-туннель abpardevpn приостановлен из-за отсутствия подключения к сети - пожалуйста, проверьте настройки сети</string>
     <string name="node_under_construction_text">Это местоположение находится на техническом обслуживании. Повторите попытку позже или перейдите на страницу «Статус» для получения дополнительной информации. https://windscribe.com/status</string>
     <string name="load_loading">Загрузка</string>
     <string name="load_nothing_found">Здесь ничего нет</string>
@@ -383,7 +383,7 @@
     <string name="preferred_protocol_description_secondary">Выберите, следует ли подключаться с помощью рекомендуемого протокола туннелирования или укажите протокол по вашему выбору.</string>
     <string name="location_order_description">Упорядочить локации в алфавитном порядке, географически или по задержке.</string>
     <string name="latency_display_description">Отображать задержку в виде полос или в миллисекундах.</string>
-    <string name="language_description">Локализовать Windscribe на поддерживаемые языки.</string>
+    <string name="language_description">Локализовать abpardevpn на поддерживаемые языки.</string>
     <string name="notification_stats_description">Показывать статистику трафика в шторке уведомлений.</string>
     <string name="location_load_description">Показывает загруженность локации. Чем меньше дуга круга, тем меньше нагрузка (использование).</string>
     <string name="haptic_feedback_description">Вибрировать при определённых действиях пользователя</string>
@@ -424,8 +424,8 @@
     <string name="protocol_change_is_not_available_for_custom_config">Изменение протокола недоступно для пользовательских конфигураций.</string>
     <string name="disconnect">Отключиться</string>
     <string name="emergency_connect">Экстренное подключение</string>
-    <string name="emergency_connect_description">Не удаётся получить доступ к Windscribe.com или войти в приложение из-за ограничений сети? Подключитесь к специальному серверу, который разблокирует весь Windscribe.</string>
-    <string name="emergency_connected_description">Теперь вы подключены к серверу Windscribe. Попробуйте войти еще раз.</string>
+    <string name="emergency_connect_description">Не удаётся получить доступ к abpardevpn.com или войти в приложение из-за ограничений сети? Подключитесь к специальному серверу, который разблокирует весь abpardevpn.</string>
+    <string name="emergency_connected_description">Теперь вы подключены к серверу abpardevpn. Попробуйте войти еще раз.</string>
     <string name="current_network">ТЕКУЩАЯ СЕТЬ</string>
     <string name="other_networks">ДРУГИЕ СЕТИ</string>
     <string name="required">(Обязательно)</string>
@@ -473,7 +473,7 @@
     <string name="allow_all_the_time_location_access_required">Требуется доступ к местоположению уровня «Разрешить всегда»!</string>
     <string name="enable_location_access">Включить доступ к местоположению</string>
     <string name="location_permission_required">Требуется разрешение на определение местоположения</string>
-    <string name="foreground_location_permission_reason">Windscribe требуется разрешение на определение местоположения для того, чтобы функция «Белый список сети» работала.  Это разрешение требуется для доступа к именам сетей Wi-Fi. Разрешение используется исключительно для этой функции, а также для функции подмены GPS. Данные о вашем местоположении не покидают ваше устройство и не используются ни для чего другого.</string>
+    <string name="foreground_location_permission_reason">abpardevpn требуется разрешение на определение местоположения для того, чтобы функция «Белый список сети» работала.  Это разрешение требуется для доступа к именам сетей Wi-Fi. Разрешение используется исключительно для этой функции, а также для функции подмены GPS. Данные о вашем местоположении не покидают ваше устройство и не используются ни для чего другого.</string>
     <string name="missing_location_permission">Отсутствует разрешение на определение местоположения</string>
     <string name="location_permission_is_required_to_use_this_feature_go_to_app_settings_permissions_location_and_select_allow_all_the_time">Для использования этой функции требуется разрешение на определение местоположения. Перейдите в настройки приложения &amp;gt; Разрешения &amp;gt; Местоположение и выберите Разрешить всегда.</string>
     <string name="anti_censorship">Обход блокировок</string>
@@ -558,7 +558,7 @@
     <string name="confirmed_email_required">Для использования ваучера у вас должна быть учетная запись с подтвержденным email.</string>
     <string name="voucher_code_used_already">Предоставленный ваучер уже использован.</string>
     <string name="power_whitelist_title">Оптимизация батареи</string>
-    <string name="power_whitelist_summary">Пожалуйста, удалите Windscribe из настроек оптимизации батареи для поддержания стабильного соединения.</string>
+    <string name="power_whitelist_summary">Пожалуйста, удалите abpardevpn из настроек оптимизации батареи для поддержания стабильного соединения.</string>
     <string name="never_aks_again_for_permission">Больше не спрашивать</string>
     <string name="slide_puzzle_piece_into_place">Перетащите левое изображение в вырез справа</string>
     <string name="complete_puzzle_to_continue">Завершите головоломку для продолжения</string>
@@ -636,7 +636,7 @@
     <string name="add_two_fa">Добавить 2FA</string>
     <string name="already_have_account_log_in">Уже есть аккаунт? Войти</string>
     <string name="alternate">Альтернативный</string>
-    <string name="anti_censorship_screen_description">Эти настройки снижают производительность, включайте только если Windscribe не подключается обычным способом.</string>
+    <string name="anti_censorship_screen_description">Эти настройки снижают производительность, включайте только если abpardevpn не подключается обычным способом.</string>
     <string name="anti_censorship_screen_title">Антицензура</string>
     <string name="anti_censorship_settings">Настройки антицензуры</string>
     <string name="config_title">Название конфигурации</string>
@@ -698,9 +698,9 @@
     <string name="notification_action_connect">Подключить</string>
     <string name="notification_action_turn_off">Выключить</string>
     <string name="accessibility_status_paused">Приостановлено, ваш трафик не защищён</string>
-    <string name="accessibility_status_blocked">Заблокировано, интернет отключён, пока вы не выключите Windscribe</string>
-    <string name="notification_account_banned">Аккаунт заблокирован — выключите Windscribe, чтобы восстановить интернет</string>
-    <string name="notification_account_expired">Срок действия аккаунта истёк — выключите Windscribe, чтобы восстановить интернет, затем обновите план</string>
+    <string name="accessibility_status_blocked">Заблокировано, интернет отключён, пока вы не выключите abpardevpn</string>
+    <string name="notification_account_banned">Аккаунт заблокирован — выключите abpardevpn, чтобы восстановить интернет</string>
+    <string name="notification_account_expired">Срок действия аккаунта истёк — выключите abpardevpn, чтобы восстановить интернет, затем обновите план</string>
     <string name="notification_action_retry">Повторить</string>
     <string name="notification_awaiting_session">Ожидание обновления сессии</string>
     <string name="notification_blocked">Не удалось подключиться — трафик заблокирован</string>

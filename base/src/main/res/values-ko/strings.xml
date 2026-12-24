@@ -16,7 +16,7 @@
     <string name="common_password">입력하신 비밀번호는 흔히 사용되는 비밀번호로 안전하지 않습니다.</string>
     <string name="password_requirement">8자 이상, 대문자와 소문자 각각 하나 이상 포함 (예: \"Hello1234\", \"Solyanka\")</string>
     <string name="passwords_do_not_match">비밀번호가 일치하지 않습니다.</string>
-    <string name="failed_network_alert">차단된 네트워크에 연결되어 있어 Windscribe에 접속할 수 없습니다. 메인 화면에서 \"긴급 연결\" 기능을 사용한 후 다시 가입 또는 로그인을 시도해 보세요. 그래도 안 되면 저희에게 문의해 주세요.</string>
+    <string name="failed_network_alert">차단된 네트워크에 연결되어 있어 abpardevpn에 접속할 수 없습니다. 메인 화면에서 \"긴급 연결\" 기능을 사용한 후 다시 가입 또는 로그인을 시도해 보세요. 그래도 안 되면 저희에게 문의해 주세요.</string>
     <string name="failed_network_title">제한된 네트워크 감지됨</string>
     <string name="fa_required_error">2FA 코드가 필요합니다.</string>
     <string name="fa_invalid_error">2FA 코드가 올바르지 않습니다.</string>
@@ -143,7 +143,7 @@
     <string name="state_auth_failed">인증 실패</string>
     <string name="state_no_network">사용 가능한 네트워크 대기 중</string>
     <string name="news_feed">뉴스 피드</string>
-    <string name="news_feed_welcome">여기에서 공지 사항과 Windscribe 관련 뉴스를 확인하실 수 있습니다. 맛있는 케이크 소식도 있을지도 몰라요. 모두가 케이크를 좋아하니까요!</string>
+    <string name="news_feed_welcome">여기에서 공지 사항과 abpardevpn 관련 뉴스를 확인하실 수 있습니다. 맛있는 케이크 소식도 있을지도 몰라요. 모두가 케이크를 좋아하니까요!</string>
     <string name="news_feed_welcome_title">WINDSCRIBE에 오신 것을 환영합니다</string>
     <string name="rate_the_app">Windscribe 평가하기</string>
     <string name="may_be_later">나중에</string>
@@ -219,7 +219,7 @@
     <string name="help_me">도와주세요!</string>
     <string name="logout">로그아웃</string>
     <string name="preference">환경 설정</string>
-    <string name="logout_alert_description">Windscribe에서 로그아웃하시겠습니까?</string>
+    <string name="logout_alert_description">abpardevpn에서 로그아웃하시겠습니까?</string>
     <string name="sort_by">위치 정렬</string>
     <string name="display_latency">지연 시간 표시</string>
     <string name="preferred_language">언어</string>
@@ -239,7 +239,7 @@
     <string name="apps">앱</string>
     <string name="always_on">상시 VPN</string>
     <string name="always_on_warning">\"상시 VPN\"을 사용하면 Android가 VPN 연결을 제어하여 VPN 터널이 활성화되지 않은 상태에서는 데이터가 기기를 떠날 수 없도록 합니다.</string>
-    <string name="always_on_setting">Android 10 이상 기기에서는 기기 부팅 시 Windscribe가 시작되도록 상시 VPN을 구성해야 합니다.</string>
+    <string name="always_on_setting">Android 10 이상 기기에서는 기기 부팅 시 abpardevpn가 시작되도록 상시 VPN을 구성해야 합니다.</string>
     <string name="forget_network">네트워크 삭제</string>
     <string name="network_secured">보안됨</string>
     <string name="network_unsecured">보안되지 않음</string>
@@ -253,7 +253,7 @@
     <string name="auto_start_on_boot">부팅 시 자동 연결</string>
     <string name="enable_start_on_boot">부팅 시 시작 활성화</string>
     <string name="grant_permission">권한 허용</string>
-    <string name="reason_for_location_permission">Windscribe는 \"네트워크 화이트리스트\" 기능을 위해 백그라운드에서 실행되는 동안 위치 권한이 필요합니다. 이 권한은 Wi-Fi 네트워크 이름에 접근하는 데 필요합니다. 이 권한은 오직 이 기능과 GPS 스푸핑 기능에만 사용됩니다. 위치 데이터는 기기 밖으로 유출되지 않으며 다른 용도로 사용되지 않습니다.</string>
+    <string name="reason_for_location_permission">abpardevpn는 \"네트워크 화이트리스트\" 기능을 위해 백그라운드에서 실행되는 동안 위치 권한이 필요합니다. 이 권한은 Wi-Fi 네트워크 이름에 접근하는 데 필요합니다. 이 권한은 오직 이 기능과 GPS 스푸핑 기능에만 사용됩니다. 위치 데이터는 기기 밖으로 유출되지 않으며 다른 용도로 사용되지 않습니다.</string>
     <string name="location_permission_for_ssid">선호 프로토콜 및 자동 연결을 설정하려면 위치 권한이 필요합니다.</string>
     <string name="disclaimer">면책 조항</string>
     <string name="location_permission">위치 권한</string>
@@ -262,7 +262,7 @@
     <string name="feature3">로그 없음</string>
     <string name="feature4">스트리밍 차단 해제</string>
     <string name="knowledge_base">지식 베이스</string>
-    <string name="knowledge_base_description">Windscribe에 대해 알아야 할 모든 것.</string>
+    <string name="knowledge_base_description">abpardevpn에 대해 알아야 할 모든 것.</string>
     <string name="talk_to_garry">Garry와 대화하기</string>
     <string name="talk_to_garry_description">도움이 필요하신가요? Garry가 대부분의 문제를 도와드릴 수 있습니다.</string>
     <string name="contact_humans">\"사람\"에게 문의하기</string>
@@ -373,7 +373,7 @@
     <string name="favourite">즐겨찾기</string>
     <string name="windflix">Windflix</string>
     <string name="static_ip">고정 IP</string>
-    <string name="disconnect_alert_no_network">네트워크 연결이 없어 Windscribe VPN 터널이 일시 중지되었습니다. 네트워크 설정을 확인해 주세요.</string>
+    <string name="disconnect_alert_no_network">네트워크 연결이 없어 abpardevpn VPN 터널이 일시 중지되었습니다. 네트워크 설정을 확인해 주세요.</string>
     <string name="node_under_construction_text">이 위치는 점검 중입니다. 나중에 다시 시도하거나 상태 페이지에서 자세한 정보를 확인하세요. https://windscribe.com/status</string>
     <string name="load_loading">로딩 중</string>
     <string name="load_nothing_found">표시할 내용이 없습니다.</string>
@@ -399,7 +399,7 @@
     <string name="preferred_protocol_description_secondary">이 네트워크에 가장 적합한 프로토콜을 선택하세요. 이 설정은 모든 글로벌 연결 설정보다 우선합니다.</string>
     <string name="location_order_description">위치 목록을 알파벳, 지리 또는 지연 시간 순서로 정렬합니다.</string>
     <string name="latency_display_description">지연 시간을 신호 강도 막대 또는 밀리초(ms)로 표시합니다.</string>
-    <string name="language_description">Windscribe를 지원되는 언어로 표시합니다.</string>
+    <string name="language_description">abpardevpn를 지원되는 언어로 표시합니다.</string>
     <string name="notification_stats_description">알림에 트래픽 통계를 표시합니다.</string>
     <string name="location_load_description">위치의 부하를 표시합니다. 원호가 작을수록 부하(사용량)가 적습니다.</string>
     <string name="haptic_feedback_description">사용자 동작에 대한 물리적 반응(진동)</string>
@@ -440,8 +440,8 @@
     <string name="protocol_change_is_not_available_for_custom_config">사용자 지정 구성에서는 프로토콜 변경을 사용할 수 없습니다.</string>
     <string name="disconnect">연결 해제</string>
     <string name="emergency_connect">긴급 연결</string>
-    <string name="emergency_connect_description">Windscribe에 접속할 수 없나요? 당사 서버에 연결하여 제한된 네트워크의 차단을 해제하세요.</string>
-    <string name="emergency_connected_description">이제 Windscribe 서버에 연결되었습니다. 다시 로그인해 보세요.</string>
+    <string name="emergency_connect_description">abpardevpn에 접속할 수 없나요? 당사 서버에 연결하여 제한된 네트워크의 차단을 해제하세요.</string>
+    <string name="emergency_connected_description">이제 abpardevpn 서버에 연결되었습니다. 다시 로그인해 보세요.</string>
     <string name="current_network">현재 네트워크</string>
     <string name="other_networks">다른 네트워크</string>
     <string name="required">(필수)</string>
@@ -489,7 +489,7 @@
     <string name="allow_all_the_time_location_access_required">\"항상 허용\" 위치 접근이 필요합니다.</string>
     <string name="enable_location_access">위치 접근 활성화</string>
     <string name="location_permission_required">위치 권한이 필요합니다.</string>
-    <string name="foreground_location_permission_reason">Windscribe는 \"네트워크 화이트리스트\" 기능을 위해 위치 권한이 필요합니다. 이 권한은 Wi-Fi 네트워크 이름에 접근하는 데 필요합니다. 이 권한은 오직 이 기능과 GPS 스푸핑 기능에만 사용됩니다. 위치 데이터는 기기 밖으로 유출되지 않으며 다른 용도로 사용되지 않습니다.</string>
+    <string name="foreground_location_permission_reason">abpardevpn는 \"네트워크 화이트리스트\" 기능을 위해 위치 권한이 필요합니다. 이 권한은 Wi-Fi 네트워크 이름에 접근하는 데 필요합니다. 이 권한은 오직 이 기능과 GPS 스푸핑 기능에만 사용됩니다. 위치 데이터는 기기 밖으로 유출되지 않으며 다른 용도로 사용되지 않습니다.</string>
     <string name="missing_location_permission">위치 권한이 없습니다.</string>
     <string name="location_permission_is_required_to_use_this_feature_go_to_app_settings_permissions_location_and_select_allow_all_the_time">이 기능을 사용하려면 위치 권한이 필요합니다. 앱 설정 &gt; 권한 &gt; 위치로 이동하여 항상 허용을 선택하세요.</string>
     <string name="location_permission_disclosure_title">위치 권한 공개</string>
@@ -498,7 +498,7 @@
     <string name="anti_censorship">검열 우회</string>
     <string name="anti_censorship_settings">검열 우회 설정</string>
     <string name="anti_censorship_screen_title">검열 우회</string>
-    <string name="anti_censorship_screen_description">성능이 저하될 수 있으므로 Windscribe가 정상적으로 연결되지 않을 때만 활성화하세요.</string>
+    <string name="anti_censorship_screen_description">성능이 저하될 수 있으므로 abpardevpn가 정상적으로 연결되지 않을 때만 활성화하세요.</string>
     <string name="anti_censorship_explainer">적대적인 환경에서도 VPN에 연결하세요.</string>
     <string name="protocol_tweaks">프로토콜 조정</string>
     <string name="protocol_tweaks_description">WireGuard, OpenVPN, Stealth 프로토콜에 적용되는 프로토콜 수준 변경 사항입니다.</string>
@@ -543,7 +543,7 @@
     <string name="confirmed_email_required">확인된 이메일이 필요합니다.</string>
     <string name="voucher_code_used_already">이 계정에 이미 바우처가 적용되었거나 코드가 이미 사용되었습니다.</string>
     <string name="power_whitelist_title">배터리 최적화 비활성화</string>
-    <string name="power_whitelist_summary">안정적인 연결을 유지하려면 배터리 최적화 설정에서 Windscribe를 제외해 주세요. IKEv2 연결의 중단 없는 서비스를 보장합니다.</string>
+    <string name="power_whitelist_summary">안정적인 연결을 유지하려면 배터리 최적화 설정에서 abpardevpn를 제외해 주세요. IKEv2 연결의 중단 없는 서비스를 보장합니다.</string>
     <string name="never_aks_again_for_permission">다시 묻지 않기</string>
     <string name="upgrade_to_stay_protected">지금 업그레이드하여 보호를 유지하거나 %s에 대역폭이 재설정될 때까지 기다리세요.</string>
     <string name="changelog">변경 로그</string>
@@ -675,9 +675,9 @@
     <string name="notification_action_connect">연결</string>
     <string name="notification_action_turn_off">끄기</string>
     <string name="accessibility_status_paused">일시 중지됨, 트래픽이 보호되지 않습니다</string>
-    <string name="accessibility_status_blocked">차단됨, Windscribe를 끌 때까지 인터넷이 꺼져 있습니다</string>
-    <string name="notification_account_banned">계정이 차단됨 — 인터넷을 복구하려면 Windscribe를 끄세요</string>
-    <string name="notification_account_expired">계정이 만료됨 — 인터넷을 복구하려면 Windscribe를 끈 다음 업그레이드하세요</string>
+    <string name="accessibility_status_blocked">차단됨, abpardevpn를 끌 때까지 인터넷이 꺼져 있습니다</string>
+    <string name="notification_account_banned">계정이 차단됨 — 인터넷을 복구하려면 abpardevpn를 끄세요</string>
+    <string name="notification_account_expired">계정이 만료됨 — 인터넷을 복구하려면 abpardevpn를 끈 다음 업그레이드하세요</string>
     <string name="notification_action_retry">다시 시도</string>
     <string name="notification_awaiting_session">세션 업데이트를 기다리는 중</string>
     <string name="notification_blocked">연결할 수 없음 — 트래픽이 차단되었습니다</string>

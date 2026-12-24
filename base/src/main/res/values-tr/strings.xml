@@ -14,7 +14,7 @@
     <string name="small_password">Şifreniz en az 8 karakter olmalıdır (ör. \"Hello1234\", \"Solyanka\").</string>
     <string name="common_password">Girdiğiniz şifre yaygın olarak kullanılmakta ve güvenli değil.</string>
     <string name="password_requirement">En az bir büyük ve bir küçük harf içeren 8 veya daha fazla karakter (ör. \"Hello1234\", \"Solyanka\").</string>
-    <string name="failed_network_alert">Windscribe\'ı engelleyen son derece kısıtlayıcı bir ağda görünüyorsunuz. Lütfen ana ekrandaki "Acil Bağlantı" özelliğini kullanın ve ardından tekrar kayıt olmayı veya giriş yapmayı deneyin. Başarısız olursanız, lütfen bizimle iletişime geçin.</string>
+    <string name="failed_network_alert">abpardevpn\'ı engelleyen son derece kısıtlayıcı bir ağda görünüyorsunuz. Lütfen ana ekrandaki "Acil Bağlantı" özelliğini kullanın ve ardından tekrar kayıt olmayı veya giriş yapmayı deneyin. Başarısız olursanız, lütfen bizimle iletişime geçin.</string>
     <string name="failed_network_title">Kısıtlayıcı Ağ Algılandı</string>
     <string name="fa_required_error">2FA kodu gereklidir</string>
     <string name="fa_invalid_error">Geçersiz 2FA kodu</string>
@@ -138,7 +138,7 @@
     <string name="state_auth_failed">Kimlik doğrulama başarısız oldu</string>
     <string name="state_no_network">Kullanılabilir ağ bekleniyor</string>
     <string name="news_feed">Haber Kaynağı</string>
-    <string name="news_feed_welcome">Windscribe ile ilgili duyuruları ve genel haberleri burada bulabilirsiniz. Belki de lezzetli pasta, Herkes pastayı sever!</string>
+    <string name="news_feed_welcome">abpardevpn ile ilgili duyuruları ve genel haberleri burada bulabilirsiniz. Belki de lezzetli pasta, Herkes pastayı sever!</string>
     <string name="news_feed_welcome_title">WINDSCRIBE\A HOŞGELDİNİZ</string>
     <string name="rate_the_app">Windscribe Oranı</string>
     <string name="may_be_later">Belki daha sonra</string>
@@ -208,7 +208,7 @@
     <string name="help_me">Yardım et!</string>
     <string name="logout">Oturumu Kapat</string>
     <string name="preference">Tercihler</string>
-    <string name="logout_alert_description">Windscribe\dan çıkış yapmak istediğinizden emin misiniz?</string>
+    <string name="logout_alert_description">abpardevpn\dan çıkış yapmak istediğinizden emin misiniz?</string>
     <string name="sort_by">Konum Sırası</string>
     <string name="display_latency">Ekran Gecikmesi</string>
     <string name="preferred_language">Dil</string>
@@ -228,7 +228,7 @@
     <string name="apps">UYGULAMALAR</string>
     <string name="always_on">Her zaman açık VPN</string>
     <string name="always_on_warning">\"Her Zaman Açık\" VPN, Android\in VPN bağlantısını kontrol etmesine ve VPN tüneli dolmadıkça hiçbir verinin cihazdan çıkamamasını sağlar.</string>
-    <string name="always_on_setting">Android 10+ cihazlar, Windscribe\ın cihaz önyüklemesinde başlaması için Her Zaman Açık VPN\in yapılandırılmasını gerektirir.</string>
+    <string name="always_on_setting">Android 10+ cihazlar, abpardevpn\ın cihaz önyüklemesinde başlaması için Her Zaman Açık VPN\in yapılandırılmasını gerektirir.</string>
     <string name="forget_network">Ağı unut</string>
     <string name="network_secured">Güvenli</string>
     <string name="network_unsecured">Güvenli olmayan</string>
@@ -242,7 +242,7 @@
     <string name="auto_start_on_boot">Önyüklemede Otomatik Bağlantı</string>
     <string name="enable_start_on_boot">Önyüklemede Başlat\ı etkinleştir</string>
     <string name="grant_permission">İzin Ver</string>
-    <string name="reason_for_location_permission">Windscribe, \"Ağ Beyaz Listesi\" özelliğinin çalışması için arka planda çalışırken konum iznine ihtiyaç duyar.  Bu izin, Wifi ağ adlarına erişmek için gereklidir. Bu izin yalnızca bu özellik ve GPS kimlik sahtekarlığı işlevi için kullanılır. Konum verileriniz cihazınızdan çıkmaz ve başka hiçbir şey için kullanılmaz.</string>
+    <string name="reason_for_location_permission">abpardevpn, \"Ağ Beyaz Listesi\" özelliğinin çalışması için arka planda çalışırken konum iznine ihtiyaç duyar.  Bu izin, Wifi ağ adlarına erişmek için gereklidir. Bu izin yalnızca bu özellik ve GPS kimlik sahtekarlığı işlevi için kullanılır. Konum verileriniz cihazınızdan çıkmaz ve başka hiçbir şey için kullanılmaz.</string>
     <string name="location_permission_for_ssid">Tercih edilen protokolleri ayarlamak ve otomatik bağlanmak için gereken konum izni.</string>
     <string name="disclaimer">Feragatname</string>
     <string name="location_permission">Konum izni</string>
@@ -251,7 +251,7 @@
     <string name="feature3">Günlük kaydı yok</string>
     <string name="feature4">Yayının kilidini açma</string>
     <string name="knowledge_base">Bilgi bankası</string>
-    <string name="knowledge_base_description">Windscribe hakkında bilmeniz gereken her şey.</string>
+    <string name="knowledge_base_description">abpardevpn hakkında bilmeniz gereken her şey.</string>
     <string name="talk_to_garry">Garry ile konuş</string>
     <string name="talk_to_garry_description">Yardım mı lazım? Garry çoğu sorunda size yardımcı olabilir, onunla konuşun.</string>
     <string name="contact_humans">\"İnsanlarla\" İletişime Geçin</string>
@@ -358,7 +358,7 @@
     <string name="all">Tüm</string>
     <string name="favourite">Gözde</string>
     <string name="static_ip">Statik IP</string>
-    <string name="disconnect_alert_no_network">Windscribe VPN tüneli ağ bağlantısı olmadığı için duraklatıldı - lütfen ağ ayarlarınızı kontrol edin</string>
+    <string name="disconnect_alert_no_network">abpardevpn VPN tüneli ağ bağlantısı olmadığı için duraklatıldı - lütfen ağ ayarlarınızı kontrol edin</string>
     <string name="node_under_construction_text">Bu konum bakım altındadır. Daha sonra tekrar deneyin veya daha fazla bilgi için Durum sayfamıza gidin. https://windscribe.com/status</string>
     <string name="load_loading">Yükleme</string>
     <string name="load_nothing_found">Burada görülecek bir şey yok</string>
@@ -383,7 +383,7 @@ son seçilen yer.</string>
     <string name="preferred_protocol_description_secondary">Bu ağ için en iyi protokolü seçin. Bu, tüm genel bağlantı ayarlarını geçersiz kılar.</string>
     <string name="location_order_description">Konum listesini alfabenin, coğrafyanın veya gecikmenin artan sırasına göre düzenleyin.</string>
     <string name="latency_display_description">Gecikmeyi sinyal gücü çubukları olarak veya milisaniye cinsinden görüntüleyin.</string>
-    <string name="language_description">Windscribe\ı desteklenen dillere yerelleştirin.</string>
+    <string name="language_description">abpardevpn\ı desteklenen dillere yerelleştirin.</string>
     <string name="notification_stats_description">Bildirimde trafik istatistiklerini gösterin.</string>
     <string name="location_load_description">Bir konumun yükünü gösterir. Daire yayı küçüldükçe yük (kullanım) azalır.</string>
     <string name="haptic_feedback_description">Kullanıcı eylemlerine fiziksel tepkiler (Titreşim)</string>
@@ -424,8 +424,8 @@ son seçilen yer.</string>
     <string name="protocol_change_is_not_available_for_custom_config">Özel Yapılandırmalar için protokol değişikliği kullanılamaz.</string>
     <string name="disconnect">Ayırmak</string>
     <string name="emergency_connect">Acil Durum Bağlantısı</string>
-    <string name="emergency_connect_description">Windscribe\a erişemiyor musunuz? Kısıtlayıcı ağınızın engelini kaldırmak için sunucularımıza bağlanın.</string>
-    <string name="emergency_connected_description">Artık Windscribe sunucusuna bağlandınız. Tekrar giriş yapmayı deneyin.</string>
+    <string name="emergency_connect_description">abpardevpn\a erişemiyor musunuz? Kısıtlayıcı ağınızın engelini kaldırmak için sunucularımıza bağlanın.</string>
+    <string name="emergency_connected_description">Artık abpardevpn sunucusuna bağlandınız. Tekrar giriş yapmayı deneyin.</string>
     <string name="current_network">MEVCUT AĞ</string>
     <string name="other_networks">DIĞER AĞLAR</string>
     <string name="required">(Gerekli)</string>
@@ -473,7 +473,7 @@ son seçilen yer.</string>
     <string name="allow_all_the_time_location_access_required">\"Her zaman izin ver\" Konum Erişimi Gerekli!</string>
     <string name="enable_location_access">Konum Erişimini Etkinleştir</string>
     <string name="location_permission_required">Konum izni gereklidir</string>
-    <string name="foreground_location_permission_reason">Windscribe\ın \"Ağ Beyaz Listesi\" özelliğinin çalışması için konum iznine ihtiyacı vardır.  Bu izin, Wifi ağ adlarına erişmek için gereklidir. Bu izin yalnızca bu özellik ve GPS kimlik sahtekarlığı işlevi için kullanılır. Konum verileriniz cihazınızdan çıkmaz ve başka hiçbir şey için kullanılmaz.</string>
+    <string name="foreground_location_permission_reason">abpardevpn\ın \"Ağ Beyaz Listesi\" özelliğinin çalışması için konum iznine ihtiyacı vardır.  Bu izin, Wifi ağ adlarına erişmek için gereklidir. Bu izin yalnızca bu özellik ve GPS kimlik sahtekarlığı işlevi için kullanılır. Konum verileriniz cihazınızdan çıkmaz ve başka hiçbir şey için kullanılmaz.</string>
     <string name="missing_location_permission">Eksik konum izni</string>
     <string name="location_permission_is_required_to_use_this_feature_go_to_app_settings_permissions_location_and_select_allow_all_the_time">Bu özelliği kullanmak için konum izni gereklidir. Uygulama ayarları\&amp;gt; İzinler &amp;gt; Konum\a gidin ve Her zaman izin ver\i seçin.</string>
     <string name="anti_censorship">Sansürü Aşın</string>
@@ -558,7 +558,7 @@ son seçilen yer.</string>
     <string name="confirmed_email_required">Kupon kullanmak için onaylanmış e-posta içeren bir hesabınız olmalıdır.</string>
     <string name="voucher_code_used_already">Sağlanan kupon zaten kullanılmış.</string>
     <string name="power_whitelist_title">Pil optimizasyonu</string>
-    <string name="power_whitelist_summary">Stabil bağlantıyı korumak için lütfen Windscribe\'ı pil optimizasyonu ayarlarından kaldırın.</string>
+    <string name="power_whitelist_summary">Stabil bağlantıyı korumak için lütfen abpardevpn\'ı pil optimizasyonu ayarlarından kaldırın.</string>
     <string name="never_aks_again_for_permission">Bir daha sorma</string>
     <string name="slide_puzzle_piece_into_place">Soldaki görseli sağdaki boşluğa kaydırın</string>
     <string name="complete_puzzle_to_continue">Devam etmek için bulmacayı tamamlayın</string>
@@ -636,7 +636,7 @@ Konum verileriniz cihazınızda kalır ve yalnızca yukarıdaki özellikler içi
     <string name="add_two_fa">2FA Ekle</string>
     <string name="already_have_account_log_in">Zaten bir hesabınız var mı? Giriş Yap</string>
     <string name="alternate">Alternatif</string>
-    <string name="anti_censorship_screen_description">Bunlar performansı düşürür, yalnızca Windscribe normal bağlanmıyorsa etkinleştirin.</string>
+    <string name="anti_censorship_screen_description">Bunlar performansı düşürür, yalnızca abpardevpn normal bağlanmıyorsa etkinleştirin.</string>
     <string name="anti_censorship_screen_title">Sansür karşıtı</string>
     <string name="anti_censorship_settings">Sansür karşıtı ayarlar</string>
     <string name="config_title">Yapılandırma Başlığı</string>
@@ -698,9 +698,9 @@ Maksimum güvenlik için, güvenilmeyen ağlarda veya root\'lanmışsa bu cihaz�
     <string name="notification_action_connect">Bağlan</string>
     <string name="notification_action_turn_off">Kapat</string>
     <string name="accessibility_status_paused">Duraklatıldı, trafiğiniz korunmuyor</string>
-    <string name="accessibility_status_blocked">Engellendi, Windscribe’ı kapatana kadar internetiniz kapalı</string>
-    <string name="notification_account_banned">Hesap yasaklandı — interneti geri getirmek için Windscribe’ı kapatın</string>
-    <string name="notification_account_expired">Hesabın süresi doldu — interneti geri getirmek için Windscribe’ı kapatın, ardından yükseltin</string>
+    <string name="accessibility_status_blocked">Engellendi, abpardevpn’ı kapatana kadar internetiniz kapalı</string>
+    <string name="notification_account_banned">Hesap yasaklandı — interneti geri getirmek için abpardevpn’ı kapatın</string>
+    <string name="notification_account_expired">Hesabın süresi doldu — interneti geri getirmek için abpardevpn’ı kapatın, ardından yükseltin</string>
     <string name="notification_action_retry">Yeniden dene</string>
     <string name="notification_awaiting_session">Oturum güncellemesi bekleniyor</string>
     <string name="notification_blocked">Bağlanılamadı — trafik engellendi</string>

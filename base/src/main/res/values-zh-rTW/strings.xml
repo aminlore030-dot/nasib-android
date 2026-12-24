@@ -14,7 +14,7 @@
     <string name="small_password">密碼長度至少為 8 個字元（例如 \"Hello1234\"、\"Solyanka\"）。</string>
     <string name="common_password">您輸入的密碼常見且不安全。</string>
     <string name="password_requirement">至少 8 個字元，且包含大寫和小寫字母（例如 \"Hello1234\"、\"Solyanka\"）。</string>
-    <string name="failed_network_alert">您似乎處於一個限制性極高的網絡中，該網絡正在阻止Windscribe。請使用主屏幕上的“緊急連接”功能，然後再次嘗試註冊或登錄。如果仍不成功，請聯繫我們。</string>
+    <string name="failed_network_alert">您似乎處於一個限制性極高的網絡中，該網絡正在阻止abpardevpn。請使用主屏幕上的“緊急連接”功能，然後再次嘗試註冊或登錄。如果仍不成功，請聯繫我們。</string>
     <string name="failed_network_title">檢測到限制性網絡</string>
     <string name="fa_required_error">需要 2FA 代码</string>
     <string name="fa_invalid_error">无效的 2FA 代码</string>
@@ -138,7 +138,7 @@
     <string name="state_auth_failed">身份验证失败</string>
     <string name="state_no_network">等待可用网络</string>
     <string name="news_feed">新闻提要</string>
-    <string name="news_feed_welcome">您可以在此处找到公告和一般Windscribe相关新闻。也许甚至是美味的蛋糕，每个人都喜欢蛋糕！</string>
+    <string name="news_feed_welcome">您可以在此处找到公告和一般abpardevpn相关新闻。也许甚至是美味的蛋糕，每个人都喜欢蛋糕！</string>
     <string name="news_feed_welcome_title">欢迎来到温抄写员</string>
     <string name="rate_the_app">率风抄写员</string>
     <string name="may_be_later">也许以后</string>
@@ -208,7 +208,7 @@
     <string name="help_me">帮帮我！</string>
     <string name="logout">注销</string>
     <string name="preference">偏好</string>
-    <string name="logout_alert_description">您确定要退出 Windscribe 吗？</string>
+    <string name="logout_alert_description">您确定要退出 abpardevpn 吗？</string>
     <string name="sort_by">位置顺序</string>
     <string name="display_latency">显示延迟</string>
     <string name="preferred_language">语言</string>
@@ -228,7 +228,7 @@
     <string name="apps">应用程序</string>
     <string name="always_on">始终在线的 VPN</string>
     <string name="always_on_warning">“始终在线”VPN允许Android控制VPN连接，并确保除非VPN隧道启动，否则任何数据都无法离开设备。</string>
-    <string name="always_on_setting">Android 10+ 裝置需要配置永遠安 VPN，以便 Windscribe 在裝置啟動時啟動。</string>
+    <string name="always_on_setting">Android 10+ 裝置需要配置永遠安 VPN，以便 abpardevpn 在裝置啟動時啟動。</string>
     <string name="forget_network">忘记网络</string>
     <string name="network_secured">担保</string>
     <string name="network_unsecured">担保</string>
@@ -242,7 +242,7 @@
     <string name="auto_start_on_boot">启动时自动连接</string>
     <string name="enable_start_on_boot">启用启动时启动</string>
     <string name="grant_permission">授予权限</string>
-    <string name="reason_for_location_permission">Windscribe在后台运行时需要位置权限才能使“网络白名单”功能正常工作。 需要此权限才能访问 Wifi 网络名称。此权限仅用于此功能以及 GPS 欺骗功能。您的位置数据不会离开您的设备，也不会用于其他任何用途。</string>
+    <string name="reason_for_location_permission">abpardevpn在后台运行时需要位置权限才能使“网络白名单”功能正常工作。 需要此权限才能访问 Wifi 网络名称。此权限仅用于此功能以及 GPS 欺骗功能。您的位置数据不会离开您的设备，也不会用于其他任何用途。</string>
     <string name="location_permission_for_ssid">设置首选协议和自动连接所需的位置权限。</string>
     <string name="disclaimer">免責聲明</string>
     <string name="location_permission">位置权限</string>
@@ -251,7 +251,7 @@
     <string name="feature3">无日志记录</string>
     <string name="feature4">解锁流媒体</string>
     <string name="knowledge_base">知识库</string>
-    <string name="knowledge_base_description">所有你需要知道的关于Windscribe。</string>
+    <string name="knowledge_base_description">所有你需要知道的关于abpardevpn。</string>
     <string name="talk_to_garry">与加里对话</string>
     <string name="talk_to_garry_description">需要協助嗎？Garry 能解決大部分問題，去找他聊聊。</string>
     <string name="contact_humans">聯絡「人類」</string>
@@ -358,7 +358,7 @@
     <string name="all">都</string>
     <string name="favourite">喜欢</string>
     <string name="static_ip">静态 IP</string>
-    <string name="disconnect_alert_no_network">由于没有网络连接，Windscribe VPN 隧道已暂停 - 请检查您的网络设置</string>
+    <string name="disconnect_alert_no_network">由于没有网络连接，abpardevpn VPN 隧道已暂停 - 请检查您的网络设置</string>
     <string name="node_under_construction_text">此位置正在维护中。请稍后重试或转到我们的状态页面以获取更多信息。https://windscribe.com/status</string>
     <string name="load_loading">装载</string>
     <string name="load_nothing_found">这里没什么可看的</string>
@@ -383,7 +383,7 @@
     <string name="preferred_protocol_description_secondary">为此网络选择最佳协议。这将覆盖所有全局连接设置。</string>
     <string name="location_order_description">按字母、地理位置或延迟的升序排列位置列表。</string>
     <string name="latency_display_description">将延迟显示为信号强度条或以毫秒为单位。</string>
-    <string name="language_description">将 Windscribe 本地化为支持的语言。</string>
+    <string name="language_description">将 abpardevpn 本地化为支持的语言。</string>
     <string name="notification_stats_description">在通知中显示流量统计信息。</string>
     <string name="location_load_description">顯示某個位置的負載。圓弧越小，負載（使用量）越低。</string>
     <string name="haptic_feedback_description">对用户操作的物理反应（振动）</string>
@@ -425,7 +425,7 @@
     <string name="disconnect">斷開</string>
     <string name="emergency_connect">紧急连接</string>
     <string name="emergency_connect_description">无法访问风抄写员？连接到我们的服务器以解锁您的限制性网络。</string>
-    <string name="emergency_connected_description">您现在已连接到Windscribe服务器。尝试重新登录。</string>
+    <string name="emergency_connected_description">您现在已连接到abpardevpn服务器。尝试重新登录。</string>
     <string name="current_network">当前网络</string>
     <string name="other_networks">其他网络</string>
     <string name="required">（必填）</string>
@@ -473,7 +473,7 @@
     <string name="allow_all_the_time_location_access_required">“一直允许”需要位置访问！</string>
     <string name="enable_location_access">启用位置信息访问</string>
     <string name="location_permission_required">需要位置权限</string>
-    <string name="foreground_location_permission_reason">Windscribe需要位置权限才能使“网络白名单”功能正常工作。 需要此权限才能访问 Wifi 网络名称。此权限仅用于此功能以及 GPS 欺骗功能。您的位置数据不会离开您的设备，也不会用于其他任何用途。</string>
+    <string name="foreground_location_permission_reason">abpardevpn需要位置权限才能使“网络白名单”功能正常工作。 需要此权限才能访问 Wifi 网络名称。此权限仅用于此功能以及 GPS 欺骗功能。您的位置数据不会离开您的设备，也不会用于其他任何用途。</string>
     <string name="missing_location_permission">缺少位置权限</string>
     <string name="location_permission_is_required_to_use_this_feature_go_to_app_settings_permissions_location_and_select_allow_all_the_time">需要位置权限才能使用此功能。转到“应用设置”&amp;gt;“权限”&amp;gt;“位置”，然后选择“始终允许”。</string>
     <string name="anti_censorship">規避審查</string>
@@ -558,7 +558,7 @@
     <string name="confirmed_email_required">需要已確認的電子郵件。</string>
     <string name="voucher_code_used_already">優惠券代碼已被使用。</string>
     <string name="power_whitelist_title">停用電池最佳化</string>
-    <string name="power_whitelist_summary">為了保持穩定的連線，請從電池最佳化設定中移除 Windscribe。這可確保 IKEv2 連線的不間斷服務。</string>
+    <string name="power_whitelist_summary">為了保持穩定的連線，請從電池最佳化設定中移除 abpardevpn。這可確保 IKEv2 連線的不間斷服務。</string>
     <string name="never_aks_again_for_permission">不再詢問</string>
     <string name="slide_puzzle_piece_into_place">將左側圖片滑入右側的缺口</string>
     <string name="complete_puzzle_to_continue">完成拼圖以繼續</string>
@@ -636,7 +636,7 @@
     <string name="add_two_fa">新增雙重驗證</string>
     <string name="already_have_account_log_in">已有帳戶？登入</string>
     <string name="alternate">替代</string>
-    <string name="anti_censorship_screen_description">這些會降低效能，僅在 Windscribe 無法正常連線時啟用。</string>
+    <string name="anti_censorship_screen_description">這些會降低效能，僅在 abpardevpn 無法正常連線時啟用。</string>
     <string name="anti_censorship_screen_title">反審查</string>
     <string name="anti_censorship_settings">反審查設定</string>
     <string name="config_title">設定標題</string>
@@ -698,9 +698,9 @@
     <string name="notification_action_connect">連線</string>
     <string name="notification_action_turn_off">關閉</string>
     <string name="accessibility_status_paused">已暫停，您的流量未受保護</string>
-    <string name="accessibility_status_blocked">已封鎖，在您關閉 Windscribe 之前無法上網</string>
-    <string name="notification_account_banned">帳戶已封鎖 — 關閉 Windscribe 以恢復網路</string>
-    <string name="notification_account_expired">帳戶已過期 — 關閉 Windscribe 以恢復網路，然後升級</string>
+    <string name="accessibility_status_blocked">已封鎖，在您關閉 abpardevpn 之前無法上網</string>
+    <string name="notification_account_banned">帳戶已封鎖 — 關閉 abpardevpn 以恢復網路</string>
+    <string name="notification_account_expired">帳戶已過期 — 關閉 abpardevpn 以恢復網路，然後升級</string>
     <string name="notification_action_retry">重試</string>
     <string name="notification_awaiting_session">正在等待工作階段更新</string>
     <string name="notification_blocked">無法連線 — 流量已被封鎖</string>

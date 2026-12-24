@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- abpardevpn logo palette -->
+    <color name="abpar_navy">#090F2C</color>
+    <color name="abpar_blue">#2478FF</color>
+    <color name="abpar_teal">#00E0C4</color>
+    <color name="abpar_indigo">#7048FF</color>
+</resources>

@@ -14,7 +14,7 @@
     <string name="small_password">Kata sandi Anda harus minimal 8 karakter (mis. \"Hello1234\", \"Solyanka\").</string>
     <string name="common_password">Kata sandi yang Anda masukkan sering digunakan dan tidak aman.</string>
     <string name="password_requirement">8 karakter atau lebih dengan setidaknya satu huruf besar dan satu huruf kecil (mis. \"Hello1234\", \"Solyanka\").</string>
-    <string name="failed_network_alert">Anda tampaknya berada di jaringan yang sangat terbatas yang memblokir Windscribe. Silakan gunakan fitur "Emergency Connect" di layar utama lalu coba daftar atau masuk lagi. Jika tidak berhasil, silakan hubungi kami.</string>
+    <string name="failed_network_alert">Anda tampaknya berada di jaringan yang sangat terbatas yang memblokir abpardevpn. Silakan gunakan fitur "Emergency Connect" di layar utama lalu coba daftar atau masuk lagi. Jika tidak berhasil, silakan hubungi kami.</string>
     <string name="failed_network_title">Jaringan Restriktif Terdeteksi</string>
     <string name="fa_required_error">Kode 2FA diperlukan</string>
     <string name="fa_invalid_error">Kode 2FA tidak valid</string>
@@ -138,7 +138,7 @@
     <string name="state_auth_failed">Autentikasi gagal</string>
     <string name="state_no_network">Menunggu jaringan yang dapat digunakan</string>
     <string name="news_feed">Kabar Berita</string>
-    <string name="news_feed_welcome">Anda akan menemukan pengumuman dan berita umum terkait Windscribe di sini. Mungkin kue yang enak, Semua orang suka kue!</string>
+    <string name="news_feed_welcome">Anda akan menemukan pengumuman dan berita umum terkait abpardevpn di sini. Mungkin kue yang enak, Semua orang suka kue!</string>
     <string name="news_feed_welcome_title">SELAMAT DATANG DI WINDSCRIBE</string>
     <string name="rate_the_app">Nilai Windscribe</string>
     <string name="may_be_later">Mungkin nanti</string>
@@ -208,7 +208,7 @@
     <string name="help_me">Tolong aku!</string>
     <string name="logout">Keluar</string>
     <string name="preference">Preferensi</string>
-    <string name="logout_alert_description">Apakah Anda yakin ingin keluar dari Windscribe?</string>
+    <string name="logout_alert_description">Apakah Anda yakin ingin keluar dari abpardevpn?</string>
     <string name="sort_by">Pesanan Lokasi</string>
     <string name="display_latency">Latensi Tampilan</string>
     <string name="preferred_language">Bahasa</string>
@@ -228,7 +228,7 @@
     <string name="apps">APLIKASI</string>
     <string name="always_on">Selalu aktif VPN</string>
     <string name="always_on_warning">\"Always On\" VPN memungkinkan Android untuk mengontrol koneksi VPN dan memastikan bahwa tidak ada data yang dapat meninggalkan perangkat kecuali terowongan VPN aktif.</string>
-    <string name="always_on_setting">Perangkat Android 10+ memerlukan VPN Selalu Aktif agar Windscribe dapat dimulai saat boot perangkat.</string>
+    <string name="always_on_setting">Perangkat Android 10+ memerlukan VPN Selalu Aktif agar abpardevpn dapat dimulai saat boot perangkat.</string>
     <string name="forget_network">Lupakan jaringan</string>
     <string name="network_secured">Aman</string>
     <string name="network_unsecured">Tidak aman</string>
@@ -242,7 +242,7 @@
     <string name="auto_start_on_boot">Hubungkan Otomatis Saat Boot</string>
     <string name="enable_start_on_boot">Aktifkan Mulai Saat Boot</string>
     <string name="grant_permission">Berikan Izin</string>
-    <string name="reason_for_location_permission">Windscribe memerlukan izin lokasi saat berjalan di latar belakang untuk membuat fitur \ \"Network Whitelist \" berfungsi.  Izin ini diperlukan untuk mengakses nama jaringan Wifi. Izin ini hanya digunakan untuk fitur ini serta fungsi spoofing GPS. Data lokasi Anda tidak meninggalkan perangkat Anda, dan tidak digunakan untuk hal lain.</string>
+    <string name="reason_for_location_permission">abpardevpn memerlukan izin lokasi saat berjalan di latar belakang untuk membuat fitur \ \"Network Whitelist \" berfungsi.  Izin ini diperlukan untuk mengakses nama jaringan Wifi. Izin ini hanya digunakan untuk fitur ini serta fungsi spoofing GPS. Data lokasi Anda tidak meninggalkan perangkat Anda, dan tidak digunakan untuk hal lain.</string>
     <string name="location_permission_for_ssid">Izin lokasi diperlukan untuk menyiapkan protokol pilihan dan koneksi otomatis.</string>
     <string name="disclaimer">Sanggahan</string>
     <string name="location_permission">Izin lokasi</string>
@@ -251,7 +251,7 @@
     <string name="feature3">Tanpa penebangan</string>
     <string name="feature4">Buka kunci streaming</string>
     <string name="knowledge_base">Basis Pengetahuan</string>
-    <string name="knowledge_base_description">Semua yang perlu Anda ketahui tentang Windscribe.</string>
+    <string name="knowledge_base_description">Semua yang perlu Anda ketahui tentang abpardevpn.</string>
     <string name="talk_to_garry">Bicaralah dengan Garry</string>
     <string name="talk_to_garry_description">Butuh bantuan? Garry bisa membantu sebagian besar masalah Anda, ajak dia bicara.</string>
     <string name="contact_humans">Hubungi \"manusia\"</string>
@@ -358,7 +358,7 @@
     <string name="all">Semua</string>
     <string name="favourite">Favorit</string>
     <string name="static_ip">IP statis</string>
-    <string name="disconnect_alert_no_network">Terowongan VPN Windscribe dijeda karena tidak ada konektivitas jaringan - silakan periksa pengaturan jaringan Anda</string>
+    <string name="disconnect_alert_no_network">Terowongan VPN abpardevpn dijeda karena tidak ada konektivitas jaringan - silakan periksa pengaturan jaringan Anda</string>
     <string name="node_under_construction_text">Lokasi ini sedang dalam pemeliharaan. Coba lagi nanti atau buka halaman Status kami untuk info lebih lanjut. https://windscribe.com/status</string>
     <string name="load_loading">Memuat</string>
     <string name="load_nothing_found">Tidak ada yang bisa dilihat di sini</string>
@@ -383,7 +383,7 @@ Lokasi terakhir yang dipilih.</string>
     <string name="preferred_protocol_description_secondary">Pilih protokol terbaik untuk jaringan ini. Tindakan ini akan menimpa semua pengaturan koneksi global.</string>
     <string name="location_order_description">Susun daftar lokasi dalam urutan naik alfabet, geografi, atau latensi.</string>
     <string name="latency_display_description">Menampilkan latensi sebagai bilah kekuatan sinyal atau dalam milidetik.</string>
-    <string name="language_description">Melokalkan Windscribe ke bahasa yang didukung.</string>
+    <string name="language_description">Melokalkan abpardevpn ke bahasa yang didukung.</string>
     <string name="notification_stats_description">Tampilkan statistik lalu lintas di notifikasi.</string>
     <string name="location_load_description">Menampilkan beban sebuah lokasi. Busur lingkaran yang lebih kecil berarti beban (penggunaan) lebih rendah.</string>
     <string name="haptic_feedback_description">Respons fisik (Getaran) terhadap tindakan pengguna</string>
@@ -424,8 +424,8 @@ Lokasi terakhir yang dipilih.</string>
     <string name="protocol_change_is_not_available_for_custom_config">Perubahan protokol tidak tersedia untuk Konfigurasi Kustom.</string>
     <string name="disconnect">Lepaskan</string>
     <string name="emergency_connect">Koneksi Darurat</string>
-    <string name="emergency_connect_description">Tidak dapat mengakses Windscribe? Hubungkan ke server kami untuk membuka blokir jaringan terbatas Anda.</string>
-    <string name="emergency_connected_description">Anda sekarang terhubung ke server Windscribe. Coba login lagi.</string>
+    <string name="emergency_connect_description">Tidak dapat mengakses abpardevpn? Hubungkan ke server kami untuk membuka blokir jaringan terbatas Anda.</string>
+    <string name="emergency_connected_description">Anda sekarang terhubung ke server abpardevpn. Coba login lagi.</string>
     <string name="current_network">JARINGAN SAAT INI</string>
     <string name="other_networks">JARINGAN LAIN</string>
     <string name="required">(Wajib)</string>
@@ -473,7 +473,7 @@ Lokasi terakhir yang dipilih.</string>
     <string name="allow_all_the_time_location_access_required">\"Izinkan sepanjang waktu\" Diperlukan Akses Lokasi!</string>
     <string name="enable_location_access">Aktifkan Akses Lokasi</string>
     <string name="location_permission_required">Izin lokasi diperlukan</string>
-    <string name="foreground_location_permission_reason">Windscribe memerlukan izin lokasi untuk membuat fitur \"Network Whitelist\" berfungsi.  Izin ini diperlukan untuk mengakses nama jaringan Wifi. Izin ini hanya digunakan untuk fitur ini serta fungsi spoofing GPS. Data lokasi Anda tidak meninggalkan perangkat Anda, dan tidak digunakan untuk hal lain.</string>
+    <string name="foreground_location_permission_reason">abpardevpn memerlukan izin lokasi untuk membuat fitur \"Network Whitelist\" berfungsi.  Izin ini diperlukan untuk mengakses nama jaringan Wifi. Izin ini hanya digunakan untuk fitur ini serta fungsi spoofing GPS. Data lokasi Anda tidak meninggalkan perangkat Anda, dan tidak digunakan untuk hal lain.</string>
     <string name="missing_location_permission">Izin lokasi tidak ada</string>
     <string name="location_permission_is_required_to_use_this_feature_go_to_app_settings_permissions_location_and_select_allow_all_the_time">Izin lokasi diperlukan untuk menggunakan fitur ini. Buka pengaturan aplikasi &amp;gt; Izin &amp;gt; Lokasi dan pilih Izinkan sepanjang waktu.</string>
     <string name="anti_censorship">Hindari Sensor</string>
@@ -558,7 +558,7 @@ Lokasi terakhir yang dipilih.</string>
     <string name="confirmed_email_required">Email terkonfirmasi diperlukan.</string>
     <string name="voucher_code_used_already">Kode voucher sudah digunakan.</string>
     <string name="power_whitelist_title">Nonaktifkan Optimasi Baterai</string>
-    <string name="power_whitelist_summary">Untuk menjaga koneksi stabil, hapus Windscribe dari pengaturan optimasi baterai. Ini akan memastikan layanan tanpa gangguan untuk koneksi IKEv2.</string>
+    <string name="power_whitelist_summary">Untuk menjaga koneksi stabil, hapus abpardevpn dari pengaturan optimasi baterai. Ini akan memastikan layanan tanpa gangguan untuk koneksi IKEv2.</string>
     <string name="never_aks_again_for_permission">Jangan tanya lagi</string>
     <string name="slide_puzzle_piece_into_place">Geser gambar kiri ke lubang di kanan</string>
     <string name="complete_puzzle_to_continue">Selesaikan puzzle untuk melanjutkan</string>
@@ -636,7 +636,7 @@ Data lokasi Anda tetap di perangkat Anda dan hanya digunakan untuk fitur di atas
     <string name="add_two_fa">Tambah 2FA</string>
     <string name="already_have_account_log_in">Sudah punya akun? Masuk</string>
     <string name="alternate">Alternatif</string>
-    <string name="anti_censorship_screen_description">Ini menurunkan kinerja, aktifkan hanya jika Windscribe tidak terhubung secara normal.</string>
+    <string name="anti_censorship_screen_description">Ini menurunkan kinerja, aktifkan hanya jika abpardevpn tidak terhubung secara normal.</string>
     <string name="anti_censorship_screen_title">Anti-sensor</string>
     <string name="anti_censorship_settings">Pengaturan Anti-sensor</string>
     <string name="config_title">Judul Konfigurasi</string>
@@ -698,9 +698,9 @@ Untuk keamanan maksimal, hindari menggunakan perangkat ini di jaringan yang tida
     <string name="notification_action_connect">Sambungkan</string>
     <string name="notification_action_turn_off">Matikan</string>
     <string name="accessibility_status_paused">Dijeda, lalu lintas Anda tidak terlindungi</string>
-    <string name="accessibility_status_blocked">Diblokir, internet Anda mati sampai Anda mematikan Windscribe</string>
-    <string name="notification_account_banned">Akun diblokir — matikan Windscribe untuk memulihkan internet</string>
-    <string name="notification_account_expired">Akun kedaluwarsa — matikan Windscribe untuk memulihkan internet, lalu tingkatkan paket</string>
+    <string name="accessibility_status_blocked">Diblokir, internet Anda mati sampai Anda mematikan abpardevpn</string>
+    <string name="notification_account_banned">Akun diblokir — matikan abpardevpn untuk memulihkan internet</string>
+    <string name="notification_account_expired">Akun kedaluwarsa — matikan abpardevpn untuk memulihkan internet, lalu tingkatkan paket</string>
     <string name="notification_action_retry">Coba lagi</string>
     <string name="notification_awaiting_session">Menunggu pembaruan sesi</string>
     <string name="notification_blocked">Tidak dapat tersambung — lalu lintas diblokir</string>

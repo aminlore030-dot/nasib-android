@@ -137,7 +137,7 @@
     <string name="state_auth_failed">توثیق ناکام</string>
     <string name="state_no_network">قابلِ استعمال نیٹ ورک کا انتظار</string>
     <string name="news_feed">خبروں کی فہرست</string>
-    <string name="news_feed_welcome">یہاں آپ کو اعلانات اور Windscribe سے متعلق عمومی خبریں ملیں گی۔ شاید مزیدار کیک بھی، کیک تو سب کو پسند ہے!</string>
+    <string name="news_feed_welcome">یہاں آپ کو اعلانات اور abpardevpn سے متعلق عمومی خبریں ملیں گی۔ شاید مزیدار کیک بھی، کیک تو سب کو پسند ہے!</string>
     <string name="news_feed_welcome_title">WINDSCRIBE میں خوش آمدید</string>
     <string name="rate_the_app">Windscribe کو ریٹ کریں</string>
     <string name="may_be_later">شاید بعد میں</string>
@@ -207,7 +207,7 @@
     <string name="help_me">میری مدد کریں!</string>
     <string name="logout">لاگ آؤٹ</string>
     <string name="preference">ترجیحات</string>
-    <string name="logout_alert_description">کیا آپ واقعی Windscribe سے لاگ آؤٹ کرنا چاہتے ہیں؟</string>
+    <string name="logout_alert_description">کیا آپ واقعی abpardevpn سے لاگ آؤٹ کرنا چاہتے ہیں؟</string>
     <string name="sort_by">مقامات کی ترتیب</string>
     <string name="display_latency">لیٹنسی دکھائیں</string>
     <string name="preferred_language">زبان</string>
@@ -227,7 +227,7 @@
     <string name="apps">ایپس</string>
     <string name="always_on">ہمیشہ فعال VPN</string>
     <string name="always_on_warning">\"ہمیشہ فعال\" VPN اینڈرائیڈ کو VPN کنکشن کنٹرول کرنے دیتا ہے اور یقینی بناتا ہے کہ جب تک VPN ٹنل فعال نہ ہو کوئی ڈیٹا ڈیوائس سے باہر نہ جائے۔</string>
-    <string name="always_on_setting">اینڈرائیڈ 10+ ڈیوائسز پر Windscribe کو ڈیوائس آن ہوتے ہی شروع کرنے کے لیے ہمیشہ فعال VPN ترتیب دینا ضروری ہے۔</string>
+    <string name="always_on_setting">اینڈرائیڈ 10+ ڈیوائسز پر abpardevpn کو ڈیوائس آن ہوتے ہی شروع کرنے کے لیے ہمیشہ فعال VPN ترتیب دینا ضروری ہے۔</string>
     <string name="forget_network">نیٹ ورک بھول جائیں</string>
     <string name="network_secured">محفوظ</string>
     <string name="network_unsecured">غیر محفوظ</string>
@@ -241,7 +241,7 @@
     <string name="auto_start_on_boot">بوٹ پر خودکار کنکشن</string>
     <string name="enable_start_on_boot">بوٹ پر آغاز فعال کریں</string>
     <string name="grant_permission">اجازت دیں</string>
-    <string name="reason_for_location_permission">\"نیٹ ورک وائٹ لسٹ\" خصوصیت کو کام کرنے کے لیے Windscribe کو پس منظر میں چلتے ہوئے مقام کی اجازت درکار ہے۔ یہ اجازت Wi-Fi نیٹ ورک کے نام تک رسائی کے لیے ضروری ہے۔ یہ صرف اسی خصوصیت اور GPS اسپوفنگ کے لیے استعمال ہوتی ہے۔ آپ کا مقام کا ڈیٹا آپ کی ڈیوائس سے باہر نہیں جاتا اور کسی اور مقصد کے لیے استعمال نہیں ہوتا۔</string>
+    <string name="reason_for_location_permission">\"نیٹ ورک وائٹ لسٹ\" خصوصیت کو کام کرنے کے لیے abpardevpn کو پس منظر میں چلتے ہوئے مقام کی اجازت درکار ہے۔ یہ اجازت Wi-Fi نیٹ ورک کے نام تک رسائی کے لیے ضروری ہے۔ یہ صرف اسی خصوصیت اور GPS اسپوفنگ کے لیے استعمال ہوتی ہے۔ آپ کا مقام کا ڈیٹا آپ کی ڈیوائس سے باہر نہیں جاتا اور کسی اور مقصد کے لیے استعمال نہیں ہوتا۔</string>
     <string name="location_permission_for_ssid">ترجیحی پروٹوکول اور خودکار کنکشن ترتیب دینے کے لیے مقام کی اجازت درکار ہے۔</string>
     <string name="disclaimer">دستبرداری</string>
     <string name="location_permission">مقام کی اجازت</string>
@@ -250,7 +250,7 @@
     <string name="feature3">کوئی لاگنگ نہیں</string>
     <string name="feature4">اسٹریمنگ کھولیں</string>
     <string name="knowledge_base">نالج بیس</string>
-    <string name="knowledge_base_description">Windscribe کے بارے میں وہ سب جو آپ کو جاننا چاہیے۔</string>
+    <string name="knowledge_base_description">abpardevpn کے بارے میں وہ سب جو آپ کو جاننا چاہیے۔</string>
     <string name="talk_to_garry">Garry سے بات کریں</string>
     <string name="talk_to_garry_description">مدد چاہیے؟ Garry زیادہ تر مسائل میں آپ کی مدد کر سکتا ہے، اس سے بات کریں۔</string>
     <string name="contact_humans">\"انسانوں\" سے رابطہ کریں</string>
@@ -359,7 +359,7 @@
     <string name="all">تمام</string>
     <string name="favourite">پسندیدہ</string>
     <string name="static_ip">سٹیٹک IP</string>
-    <string name="disconnect_alert_no_network">نیٹ ورک کنیکٹیویٹی نہ ہونے کے سبب Windscribe VPN ٹنل روک دیا گیا ہے - براہ کرم اپنی نیٹ ورک ترتیبات جانچیں</string>
+    <string name="disconnect_alert_no_network">نیٹ ورک کنیکٹیویٹی نہ ہونے کے سبب abpardevpn VPN ٹنل روک دیا گیا ہے - براہ کرم اپنی نیٹ ورک ترتیبات جانچیں</string>
     <string name="node_under_construction_text">یہ مقام زیرِ مرمت ہے۔ بعد میں دوبارہ کوشش کریں یا مزید معلومات کے لیے ہمارے اسٹیٹس صفحے پر جائیں۔ https://windscribe.com/status</string>
     <string name="load_loading">لوڈ ہو رہا ہے</string>
     <string name="load_nothing_found">یہاں دیکھنے کو کچھ نہیں</string>
@@ -384,7 +384,7 @@
     <string name="preferred_protocol_description_secondary">اس نیٹ ورک کے لیے بہترین پروٹوکول منتخب کریں۔ یہ تمام عالمی کنکشن ترتیبات پر بالادست ہوگا۔</string>
     <string name="location_order_description">مقامات کی فہرست کو حروفِ تہجی، جغرافیہ یا لیٹنسی کی صعودی ترتیب میں ترتیب دیں۔</string>
     <string name="latency_display_description">لیٹنسی کو سگنل کی قوت کی بارز یا ملی سیکنڈ میں دکھائیں۔</string>
-    <string name="language_description">Windscribe کو معاون زبانوں میں ڈھالیں۔</string>
+    <string name="language_description">abpardevpn کو معاون زبانوں میں ڈھالیں۔</string>
     <string name="notification_stats_description">نوٹیفکیشن میں ٹریفک کے اعدادوشمار دکھائیں۔</string>
     <string name="location_load_description">کسی مقام کا بوجھ دکھاتا ہے۔ دائرے کا قوس جتنا چھوٹا ہوگا، بوجھ (استعمال) اتنا ہی کم ہوگا۔</string>
     <string name="haptic_feedback_description">صارف کے اعمال پر طبیعی ردعمل (وائبریشن)</string>
@@ -425,8 +425,8 @@
     <string name="protocol_change_is_not_available_for_custom_config">حسبِ ضرورت کنفیگز کے لیے پروٹوکول کی تبدیلی دستیاب نہیں ہے۔</string>
     <string name="disconnect">منقطع کریں</string>
     <string name="emergency_connect">ہنگامی کنکشن</string>
-    <string name="emergency_connect_description">Windscribe تک رسائی نہیں مل رہی؟ اپنے محدود نیٹ ورک کو کھولنے کے لیے ہمارے سرورز سے منسلک ہوں۔</string>
-    <string name="emergency_connected_description">اب آپ Windscribe سرور سے منسلک ہیں۔ دوبارہ لاگ اِن کرنے کی کوشش کریں۔</string>
+    <string name="emergency_connect_description">abpardevpn تک رسائی نہیں مل رہی؟ اپنے محدود نیٹ ورک کو کھولنے کے لیے ہمارے سرورز سے منسلک ہوں۔</string>
+    <string name="emergency_connected_description">اب آپ abpardevpn سرور سے منسلک ہیں۔ دوبارہ لاگ اِن کرنے کی کوشش کریں۔</string>
     <string name="current_network">موجودہ نیٹ ورک</string>
     <string name="other_networks">دیگر نیٹ ورکس</string>
     <string name="required">(لازمی)</string>
@@ -474,7 +474,7 @@
     <string name="allow_all_the_time_location_access_required">“ہمیشہ اجازت دیں” مقام تک رسائی درکار ہے!</string>
     <string name="enable_location_access">مقام تک رسائی فعال کریں</string>
     <string name="location_permission_required">مقام کی اجازت درکار ہے</string>
-    <string name="foreground_location_permission_reason">\"نیٹ ورک وائٹ لسٹ\" خصوصیت کو کام کرنے کے لیے Windscribe کو مقام کی اجازت درکار ہے۔ یہ اجازت Wi-Fi نیٹ ورک کے نام تک رسائی کے لیے ضروری ہے۔ یہ صرف اسی خصوصیت اور GPS اسپوفنگ کے لیے استعمال ہوتی ہے۔ آپ کا مقام کا ڈیٹا آپ کی ڈیوائس سے باہر نہیں جاتا اور کسی اور مقصد کے لیے استعمال نہیں ہوتا۔</string>
+    <string name="foreground_location_permission_reason">\"نیٹ ورک وائٹ لسٹ\" خصوصیت کو کام کرنے کے لیے abpardevpn کو مقام کی اجازت درکار ہے۔ یہ اجازت Wi-Fi نیٹ ورک کے نام تک رسائی کے لیے ضروری ہے۔ یہ صرف اسی خصوصیت اور GPS اسپوفنگ کے لیے استعمال ہوتی ہے۔ آپ کا مقام کا ڈیٹا آپ کی ڈیوائس سے باہر نہیں جاتا اور کسی اور مقصد کے لیے استعمال نہیں ہوتا۔</string>
     <string name="missing_location_permission">مقام کی اجازت موجود نہیں</string>
     <string name="location_permission_is_required_to_use_this_feature_go_to_app_settings_permissions_location_and_select_allow_all_the_time">اس خصوصیت کے استعمال کے لیے مقام کی اجازت درکار ہے۔ ایپ کی ترتیبات &gt; اجازتیں &gt; مقام پر جائیں اور ہمیشہ اجازت دیں منتخب کریں۔</string>
     <string name="anti_censorship">سنسرشپ سے بچیں</string>
@@ -559,7 +559,7 @@
     <string name="confirmed_email_required">تصدیق شدہ ای میل درکار ہے۔</string>
     <string name="voucher_code_used_already">واؤچر کوڈ پہلے ہی استعمال ہو چکا ہے۔</string>
     <string name="power_whitelist_title">بیٹری آپٹیمائزیشن غیر فعال کریں</string>
-    <string name="power_whitelist_summary">مستحکم کنکشن برقرار رکھنے کے لیے، براہ کرم بیٹری آپٹیمائزیشن کی ترتیبات سے Windscribe کو ہٹا دیں۔ یہ IKEv2 کنکشن کے لیے بلا تعطل خدمت کو یقینی بناتا ہے۔</string>
+    <string name="power_whitelist_summary">مستحکم کنکشن برقرار رکھنے کے لیے، براہ کرم بیٹری آپٹیمائزیشن کی ترتیبات سے abpardevpn کو ہٹا دیں۔ یہ IKEv2 کنکشن کے لیے بلا تعطل خدمت کو یقینی بناتا ہے۔</string>
     <string name="never_aks_again_for_permission">دوبارہ نہ پوچھیں</string>
     <string name="slide_puzzle_piece_into_place">بائیں تصویر کو دائیں جانب خالی جگہ میں کھسکائیں</string>
     <string name="complete_puzzle_to_continue">جاری رکھنے کے لیے پہیلی مکمل کریں</string>
@@ -635,7 +635,7 @@
     <string name="add_two_fa">2FA شامل کریں</string>
     <string name="already_have_account_log_in">پہلے سے اکاؤنٹ ہے؟ لاگ ان کریں</string>
     <string name="alternate">متبادل</string>
-    <string name="anti_censorship_screen_description">یہ کارکردگی کو کم کرتے ہیں، صرف اس وقت فعال کریں جب Windscribe عام طور پر منسلک نہ ہو۔</string>
+    <string name="anti_censorship_screen_description">یہ کارکردگی کو کم کرتے ہیں، صرف اس وقت فعال کریں جب abpardevpn عام طور پر منسلک نہ ہو۔</string>
     <string name="anti_censorship_screen_title">سنسر شپ مخالف</string>
     <string name="anti_censorship_settings">سنسر شپ مخالف ترتیبات</string>
     <string name="config_title">تشکیل کا عنوان</string>
@@ -702,9 +702,9 @@
     <string name="notification_action_connect">منسلک کریں</string>
     <string name="notification_action_turn_off">بند کریں</string>
     <string name="accessibility_status_paused">موقوف، آپ کا ٹریفک محفوظ نہیں ہے</string>
-    <string name="accessibility_status_blocked">بلاک شدہ، جب تک آپ Windscribe بند نہیں کرتے آپ کا انٹرنیٹ بند رہے گا</string>
-    <string name="notification_account_banned">اکاؤنٹ پابند — انٹرنیٹ بحال کرنے کے لیے Windscribe بند کریں</string>
-    <string name="notification_account_expired">اکاؤنٹ کی میعاد ختم — انٹرنیٹ بحال کرنے کے لیے Windscribe بند کریں، پھر اپ گریڈ کریں</string>
+    <string name="accessibility_status_blocked">بلاک شدہ، جب تک آپ abpardevpn بند نہیں کرتے آپ کا انٹرنیٹ بند رہے گا</string>
+    <string name="notification_account_banned">اکاؤنٹ پابند — انٹرنیٹ بحال کرنے کے لیے abpardevpn بند کریں</string>
+    <string name="notification_account_expired">اکاؤنٹ کی میعاد ختم — انٹرنیٹ بحال کرنے کے لیے abpardevpn بند کریں، پھر اپ گریڈ کریں</string>
     <string name="notification_action_retry">دوبارہ کوشش کریں</string>
     <string name="notification_awaiting_session">سیشن اپ ڈیٹ کا انتظار</string>
     <string name="notification_blocked">منسلک نہیں ہو سکا — ٹریفک بلاک ہے</string>

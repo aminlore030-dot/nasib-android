@@ -15,7 +15,7 @@
     <string name="small_password">Ο κωδικός πρόσβασης πρέπει να περιέχει τουλάχιστον 8 χαρακτήρες(π.χ. \"Γειά1234\", \"Δημήτρης\").</string>
     <string name="common_password">Ο κωδικός πρόσβασης χρησιμοποιήται συχνά και δεν είναι ασφαλής.</string>
     <string name="password_requirement">8 η παραπάνω χαρακτήρες με τουλάχιστον ενα πεζό και ένα κεφαλαίο γράμμα(ie. \"Γειά1234\", \"Δημήτρης\").</string>
-    <string name="failed_network_alert">Φαίνεται πως βρίσκεστε σε ένα ιδιαίτερα περιοριστικό δίκτυο που αποκλείει το Windscribe. Παρακαλώ χρησιμοποιήστε τη λειτουργία «Επείγουσα Σύνδεση» στην κύρια οθόνη και, στη συνέχεια, δοκιμάστε ξανά να εγγραφείτε ή να συνδεθείτε. Αν δεν τα καταφέρετε, παρακαλούμε επικοινωνήστε μαζί μας.</string>
+    <string name="failed_network_alert">Φαίνεται πως βρίσκεστε σε ένα ιδιαίτερα περιοριστικό δίκτυο που αποκλείει το abpardevpn. Παρακαλώ χρησιμοποιήστε τη λειτουργία «Επείγουσα Σύνδεση» στην κύρια οθόνη και, στη συνέχεια, δοκιμάστε ξανά να εγγραφείτε ή να συνδεθείτε. Αν δεν τα καταφέρετε, παρακαλούμε επικοινωνήστε μαζί μας.</string>
     <string name="failed_network_title">Ανιχνεύθηκε περιοριστικό δίκτυο</string>
     <string name="fa_required_error">Απαιτείται κωδικός ελέγχου ταυτότητας δύο παραγόντων</string>
     <string name="fa_invalid_error">Λανθασμένος κωδικός ελέγχου ταυτότητας δύο παραγόντων</string>
@@ -139,7 +139,7 @@
     <string name="state_auth_failed">Η ταυτοποίηση απέτυχε</string>
     <string name="state_no_network">Αναμονή για διαχειρίσιμο δίκτυο</string>
     <string name="news_feed">Κατάλογος ειδήσεων</string>
-    <string name="news_feed_welcome">Εδώ θα βρείτε ανακοινώσεις και γενικά νέα σχετικά με το Windscribe. Ίσως ακόμη και νόστιμο κέικ, όλοι αγαπούν το κέικ!</string>
+    <string name="news_feed_welcome">Εδώ θα βρείτε ανακοινώσεις και γενικά νέα σχετικά με το abpardevpn. Ίσως ακόμη και νόστιμο κέικ, όλοι αγαπούν το κέικ!</string>
     <string name="news_feed_welcome_title">ΚΑΛΩΣ ΗΡΘΑΤΕ ΣΤΟ WINDSCRIBE</string>
     <string name="rate_the_app">Κάντε κριτική για το Windscribe</string>
     <string name="may_be_later">Ίσως αργότερα</string>
@@ -209,7 +209,7 @@
     <string name="help_me">Βοήθειά μου!</string>
     <string name="logout">Αποσύνδεση</string>
     <string name="preference">Προτιμήσεις</string>
-    <string name="logout_alert_description">Είστε σίγουροι ότι θέλετε να αποσυνδεθείτε από το Windscribe;</string>
+    <string name="logout_alert_description">Είστε σίγουροι ότι θέλετε να αποσυνδεθείτε από το abpardevpn;</string>
     <string name="sort_by">Σειρά τοποθεσιών</string>
     <string name="display_latency">Εμφάνιση Καθυστέρησης</string>
     <string name="preferred_language">Γλώσσα</string>
@@ -228,7 +228,7 @@
     <string name="apps">ΕΦΑΡΜΟΓΕΣ</string>
     <string name="always_on">Μόνιμη ενεργοποίηση VPN</string>
     <string name="always_on_warning">Το VPN "Μόνιμη Ενεργοποίηση" επιτρέπει στο Android να ελέγχει τη σύνδεση VPN και να διασφαλίζει ότι κανένα δεδομένο δεν μπορεί να φύγει από τη συσκευή αν δεν έχει ενεργοποιηθεί η δίοδος VPN.</string>
-    <string name="always_on_setting">Οι συσκευές Android 10+ απαιτούν ρύθμιση VPN Μόνιμης Ενεργοποίησης για να εκκινήσει το Windscribe κατά την εκκίνηση της συσκευής.</string>
+    <string name="always_on_setting">Οι συσκευές Android 10+ απαιτούν ρύθμιση VPN Μόνιμης Ενεργοποίησης για να εκκινήσει το abpardevpn κατά την εκκίνηση της συσκευής.</string>
     <string name="forget_network">Ξεχάστε το δίκτυο</string>
     <string name="network_secured">Ασφαλές</string>
     <string name="network_unsecured">Μη Ασφαλές</string>
@@ -242,7 +242,7 @@
     <string name="auto_start_on_boot">Αυτόματη Σύνδεση κατά την Εκκίνηση</string>
     <string name="enable_start_on_boot">Ενεργοποίηση εκκίνησης</string>
     <string name="grant_permission">Παραχώρηση Άδειας</string>
-    <string name="reason_for_location_permission">Το Windscribe χρειάζεται την άδεια τοποθεσίας ενώ εκτελείται στο παρασκήνιο για να λειτουργήσει η λειτουργία "Λευκή λίστα δικτύου". Αυτή η άδεια απαιτείται για την πρόσβαση σε ονόματα δικτύων Wi-Fi. Αυτή η άδεια χρησιμοποιείται αποκλειστικά για αυτήν τη λειτουργία καθώς και για τη λειτουργία πλαστογράφησης GPS. Τα δεδομένα τοποθεσίας σας δεν φεύγουν από τη συσκευή σας και δεν χρησιμοποιούνται για οτιδήποτε άλλο.</string>
+    <string name="reason_for_location_permission">Το abpardevpn χρειάζεται την άδεια τοποθεσίας ενώ εκτελείται στο παρασκήνιο για να λειτουργήσει η λειτουργία "Λευκή λίστα δικτύου". Αυτή η άδεια απαιτείται για την πρόσβαση σε ονόματα δικτύων Wi-Fi. Αυτή η άδεια χρησιμοποιείται αποκλειστικά για αυτήν τη λειτουργία καθώς και για τη λειτουργία πλαστογράφησης GPS. Τα δεδομένα τοποθεσίας σας δεν φεύγουν από τη συσκευή σας και δεν χρησιμοποιούνται για οτιδήποτε άλλο.</string>
     <string name="location_permission_for_ssid">Απαιτείται άδεια τοποθεσίας για την ρύθμιση επιθυμητών πρωτοκόλλων και αυτόματης σύνδεσης.</string>
     <string name="disclaimer">Δήλωση αποποίησης</string>
     <string name="location_permission">Άδεια τοποθεσίας</string>
@@ -251,7 +251,7 @@
     <string name="feature3">Χωρίς καταγραφή</string>
     <string name="feature4">Ξεκλειδώστε μετάδοση</string>
     <string name="knowledge_base">Βάση πληροφοριών</string>
-    <string name="knowledge_base_description">Τα πάντα που χρειάζεται να γνωρίζετε για το Windscribe.</string>
+    <string name="knowledge_base_description">Τα πάντα που χρειάζεται να γνωρίζετε για το abpardevpn.</string>
     <string name="talk_to_garry">Μιλήστε στον Γκάρυ</string>
     <string name="talk_to_garry_description">Χρειάζεστε βοήθεια; Ο Γκάρυ μπορεί να σας βοηθήσει με τα περισσότερα προβλήματα, πηγαίνετε να του μιλήσετε.</string>
     <string name="contact_humans">Επικοινωνία με «ανθρώπους»</string>
@@ -362,7 +362,7 @@
     <string name="favourite">Αγαπημένο</string>
     <string name="windflix">Windflix</string>
     <string name="static_ip">Στατική IP</string>
-    <string name="disconnect_alert_no_network">Η δίοδος Windscribe VPN τίθεται σε παύση λόγω έλλειψης σύνδεσης δικτύου - παρακαλώ ελέγξτε τις ρυθμίσεις δικτύου σας</string>
+    <string name="disconnect_alert_no_network">Η δίοδος abpardevpn VPN τίθεται σε παύση λόγω έλλειψης σύνδεσης δικτύου - παρακαλώ ελέγξτε τις ρυθμίσεις δικτύου σας</string>
     <string name="node_under_construction_text">Αυτή η τοποθεσία βρίσκεται υπό συντήρηση. Δοκιμάστε ξανά αργότερα ή μεταβείτε στη σελίδα Κατάστασης για περισσότερες πληροφορίες. https://windscribe.com/status</string>
     <string name="load_loading">Γίνεται φόρτωση</string>
     <string name="load_nothing_found">Τίποτα σημαντικό εδώ</string>
@@ -388,7 +388,7 @@
     <string name="preferred_protocol_description_secondary">Επιλέξτε το καλύτερο πρωτόκολλο για αυτό το δίκτυο. Αυτό παρακάμπτει όλες τις καθολικές ρυθμίσεις σύνδεσης.</string>
     <string name="location_order_description">Ταξινόμηση της λίστας τοποθεσιών με αύξουσα αλφαβητική σειρά, γεωγραφία ή καθυστέρηση.</string>
     <string name="latency_display_description">Εμφάνιση της καθυστέρησης ως μπάρες ισχύος σήματος ή σε χιλιοστά του δευτερολέπτου.</string>
-    <string name="language_description">Τοπική προσαρμογή του Windscribe στις υποστηριζόμενες γλώσσες.</string>
+    <string name="language_description">Τοπική προσαρμογή του abpardevpn στις υποστηριζόμενες γλώσσες.</string>
     <string name="notification_stats_description">Εμφάνιση στατιστικών κίνησης στην ειδοποίηση.</string>
     <string name="location_load_description">Εμφάνιση του φόρτου (χρήσης) μιας τοποθεσίας. Μικρότερο τόξο κύκλου σημαίνει μικρότερο φόρτο.</string>
     <string name="haptic_feedback_description">Φυσικές αποκρίσεις (Δόνηση) σε ενέργειες του χρήστη</string>
@@ -428,8 +428,8 @@
     <string name="protocol_change_is_not_available_for_custom_config">Η αλλαγή πρωτοκόλλου δεν είναι διαθέσιμη για Προσαρμοσμένες Ρυθμίσεις.</string>
     <string name="disconnect">Αποσύνδεση</string>
     <string name="emergency_connect">Επείγουσα σύνδεση</string>
-    <string name="emergency_connect_description">Δεν μπορείτε να αποκτήσετε πρόσβαση στο Windscribe; Συνδεθείτε στους διακομιστές μας για να ξεμπλοκάρετε το περιοριστικό σας δίκτυο.</string>
-    <string name="emergency_connected_description">Είστε πλέον συνδεδεμένοι στον διακομιστή Windscribe. Δοκιμάστε να συνδεθείτε ξανά.</string>
+    <string name="emergency_connect_description">Δεν μπορείτε να αποκτήσετε πρόσβαση στο abpardevpn; Συνδεθείτε στους διακομιστές μας για να ξεμπλοκάρετε το περιοριστικό σας δίκτυο.</string>
+    <string name="emergency_connected_description">Είστε πλέον συνδεδεμένοι στον διακομιστή abpardevpn. Δοκιμάστε να συνδεθείτε ξανά.</string>
     <string name="current_network">ΠΑΡΟΝ ΔΙΚΤΥΟ</string>
     <string name="other_networks">ΑΛΛΑ ΔΙΚΤΥΑ</string>
     <string name="required">(Αναγκαίο)</string>
@@ -477,7 +477,7 @@
     <string name="allow_all_the_time_location_access_required">Απαιτείται πρόσβαση στην Τοποθεσία "Να επιτρέπεται συνεχώς"!</string>
     <string name="enable_location_access">Ενεργοποίηση πρόσβασης στην Τοποθεσία</string>
     <string name="location_permission_required">Απαιτείται άδεια τοποθεσίας</string>
-    <string name="foreground_location_permission_reason">Το Windscribe χρειάζεται την άδεια τοποθεσίας για να λειτουργήσει η λειτουργία "Λευκή λίστα δικτύου". Αυτή η άδεια απαιτείται για την πρόσβαση σε ονόματα δικτύων Wi-Fi. Αυτή η άδεια χρησιμοποιείται αποκλειστικά για αυτήν τη λειτουργία καθώς και για τη λειτουργία πλαστογράφησης GPS. Τα δεδομένα τοποθεσίας σας δεν φεύγουν από τη συσκευή σας και δεν χρησιμοποιούνται για οτιδήποτε άλλο.</string>
+    <string name="foreground_location_permission_reason">Το abpardevpn χρειάζεται την άδεια τοποθεσίας για να λειτουργήσει η λειτουργία "Λευκή λίστα δικτύου". Αυτή η άδεια απαιτείται για την πρόσβαση σε ονόματα δικτύων Wi-Fi. Αυτή η άδεια χρησιμοποιείται αποκλειστικά για αυτήν τη λειτουργία καθώς και για τη λειτουργία πλαστογράφησης GPS. Τα δεδομένα τοποθεσίας σας δεν φεύγουν από τη συσκευή σας και δεν χρησιμοποιούνται για οτιδήποτε άλλο.</string>
     <string name="missing_location_permission">Λείπει η άδεια τοποθεσίας</string>
     <string name="location_permission_is_required_to_use_this_feature_go_to_app_settings_permissions_location_and_select_allow_all_the_time">Απαιτείται άδεια τοποθεσίας για τη χρήση αυτής της λειτουργίας. Μεταβείτε στις ρυθμίσεις εφαρμογής &gt; Δικαιώματα &gt; Τοποθεσία και επιλέξτε "Να επιτρέπεται συνεχώς".</string>
     <string name="anti_censorship">Παράκαμψη λογοκρισίας</string>
@@ -502,7 +502,7 @@
     <string name="confirmed_email_required">Απαιτείται επιβεβαιωμένη διεύθυνση ηλεκτρονικού ταχυδρομείου.</string>
     <string name="voucher_code_used_already">Ο εκπτωτικός κωδικός είναι ήδη σε χρήση.</string>
     <string name="power_whitelist_title">Απερνεργοποιήστε την βελτιστοποίηση μπαταρίας</string>
-    <string name="power_whitelist_summary">Για να διατηρήσετε μια σταθερή σύνδεση, παρακαλώ αφαιρέστε το Windscribe από τις ρυθμίσεις βελτιστοποίησης μπαταρίας. Αυτό διαβεβαιώνει αδιάκοπτη υπηρεσία για συνδέσεις IKEv2.</string>
+    <string name="power_whitelist_summary">Για να διατηρήσετε μια σταθερή σύνδεση, παρακαλώ αφαιρέστε το abpardevpn από τις ρυθμίσεις βελτιστοποίησης μπαταρίας. Αυτό διαβεβαιώνει αδιάκοπτη υπηρεσία για συνδέσεις IKEv2.</string>
     <string name="never_aks_again_for_permission">Να μην ερωτηθώ ξανά</string>
     <string name="upgrade_to_stay_protected">Αναβαθμίστε τώρα ώστε να μείνετε προστατευμένοι ή περιμένετε μέχρι να επαναφερθεί το εύρος ζώνης σας σε %s</string>
     <string name="changelog">Κατάλογος Αλλαγών</string>
@@ -633,7 +633,7 @@
     <string name="add_two_fa">Προσθήκη 2FA</string>
     <string name="already_have_account_log_in">Έχετε ήδη λογαριασμό; Συνδεθείτε</string>
     <string name="alternate">Εναλλακτικό</string>
-    <string name="anti_censorship_screen_description">Αυτά υποβαθμίζουν την απόδοση, ενεργοποιήστε τα μόνο εάν το Windscribe δεν συνδέεται κανονικά.</string>
+    <string name="anti_censorship_screen_description">Αυτά υποβαθμίζουν την απόδοση, ενεργοποιήστε τα μόνο εάν το abpardevpn δεν συνδέεται κανονικά.</string>
     <string name="anti_censorship_screen_title">Κατά της λογοκρισίας</string>
     <string name="anti_censorship_settings">Ρυθμίσεις κατά της λογοκρισίας</string>
     <string name="confirm_password">Επιβεβαίωση κωδικού</string>
@@ -696,9 +696,9 @@
     <string name="notification_action_connect">Σύνδεση</string>
     <string name="notification_action_turn_off">Απενεργοποίηση</string>
     <string name="accessibility_status_paused">Σε παύση, η κίνησή σας δεν προστατεύεται</string>
-    <string name="accessibility_status_blocked">Αποκλεισμένο, το ίντερνετ σας είναι κλειστό μέχρι να απενεργοποιήσετε το Windscribe</string>
-    <string name="notification_account_banned">Ο λογαριασμός αποκλείστηκε — απενεργοποιήστε το Windscribe για να επανέλθει το ίντερνετ</string>
-    <string name="notification_account_expired">Ο λογαριασμός έληξε — απενεργοποιήστε το Windscribe για να επανέλθει το ίντερνετ και μετά αναβαθμίστε</string>
+    <string name="accessibility_status_blocked">Αποκλεισμένο, το ίντερνετ σας είναι κλειστό μέχρι να απενεργοποιήσετε το abpardevpn</string>
+    <string name="notification_account_banned">Ο λογαριασμός αποκλείστηκε — απενεργοποιήστε το abpardevpn για να επανέλθει το ίντερνετ</string>
+    <string name="notification_account_expired">Ο λογαριασμός έληξε — απενεργοποιήστε το abpardevpn για να επανέλθει το ίντερνετ και μετά αναβαθμίστε</string>
     <string name="notification_action_retry">Επανάληψη</string>
     <string name="notification_awaiting_session">Αναμονή για ενημέρωση συνεδρίας</string>
     <string name="notification_blocked">Δεν ήταν δυνατή η σύνδεση — η κίνηση είναι αποκλεισμένη</string>

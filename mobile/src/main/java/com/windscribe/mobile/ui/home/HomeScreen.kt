@@ -4,6 +4,7 @@ import NetworkNameSheet
 import android.annotation.SuppressLint
 import android.os.Build
 import android.widget.Toast
+import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.LinearEasing
@@ -32,6 +33,7 @@ import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.CircleShape
@@ -45,6 +47,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -81,6 +84,7 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.navigation.NavController
 import com.windscribe.mobile.R
+import com.windscribe.mobile.abpar.MinimalHome
 import com.windscribe.mobile.autosearch.AutoSearchBar
 import com.windscribe.mobile.ui.common.AnimatedIPAddress
 import com.windscribe.mobile.ui.common.AppConnectButton
@@ -129,7 +133,37 @@ fun HomeScreen(
 ) {
     HandleToast(connectionViewmodel)
     HandleGoto(connectionViewmodel, homeViewmodel, bridgeApiViewModel)
-    CompactUI(serverViewModel, connectionViewmodel, configViewmodel, homeViewmodel, bridgeApiViewModel)
+    // abpardevpn: minimal home by default; the full Windscribe UI is one tap away behind the ⋮ menu.
+    var showFullUi by rememberSaveable { mutableStateOf(false) }
+    val searchState by serverViewModel.showSearchView.collectAsState()
+    BackHandler(enabled = showFullUi && !searchState) { showFullUi = false }
+    if (showFullUi) {
+        Box(modifier = Modifier.fillMaxSize()) {
+            CompactUI(serverViewModel, connectionViewmodel, configViewmodel, homeViewmodel, bridgeApiViewModel)
+            if (!searchState) {
+                Box(
+                    modifier =
+                        Modifier
+                            .align(Alignment.TopCenter)
+                            .statusBarsPadding()
+                            .padding(top = 6.dp)
+                            .clip(RoundedCornerShape(14.dp))
+                            .background(AppColors.abparBlue.copy(alpha = 0.85f))
+                            .clickable { showFullUi = false }
+                            .padding(horizontal = 12.dp, vertical = 4.dp)
+                            .testTag("abpar_simple_mode"),
+                ) {
+                    Text("حالت ساده", color = Color.White, style = font12.copy(fontWeight = FontWeight.Bold))
+                }
+            }
+        }
+    } else {
+        ForceStatusBarIcons(true)
+        MinimalHome(
+            onOpenFullUi = { showFullUi = true },
+            onOpenSettings = { homeViewmodel.onMainMenuClick() },
+        )
+    }
 }
 
 @Composable
@@ -858,7 +892,7 @@ private fun HeaderContent(
             )
             Spacer(modifier = Modifier.width(12.dp))
             Image(
-                painter = painterResource(R.drawable.logo_home),
+                painter = painterResource(R.drawable.abpar_wordmark),
                 contentDescription = null,
                 modifier =
                     Modifier

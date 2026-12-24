@@ -7,10 +7,17 @@ object AppColors {
     val deepBlue = Color(0xFF090E19)
     var charcoalBlue = Color(0xFF0B0F16)
     val midnightNavy = Color(0xFF050A11)
-    val mediumBlue = Color(0xFF497ACF)
-    val primaryBlue = Color(0xFF0061E8)
-    val darkBlueAccent = Color(0xFF0055CD)
-    val cyberBlue = Color(0xFF3BFFEF)
+    val mediumBlue = Color(0xFF5B7CFF)
+    val primaryBlue = Color(0xFF2478FF)
+    val darkBlueAccent = Color(0xFF1C5FE0)
+    val cyberBlue = Color(0xFF00E0C4)
+
+    // abpardevpn logo palette
+    val abparIndigo = Color(0xFF7048FF)
+    val abparBlue = Color(0xFF2478FF)
+    val abparTeal = Color(0xFF00E0C4)
+    val abparNavy = Color(0xFF090F2C)
+    val abparNavyDeep = Color(0xFF030614)
 
     // White
     val white = Color(0xFFFFFFFF)

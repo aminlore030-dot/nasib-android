@@ -28,7 +28,13 @@ class AutoSearchViewModel
                         manager.disconnect()
                     }
                 }
-                else -> manager.start()
+                else -> {
+                    if (vpnState.value.status == VPNState.Status.Connected) {
+                        manager.disconnect()
+                    } else {
+                        manager.start()
+                    }
+                }
             }
         }
     }

@@ -14,7 +14,7 @@
     <string name="small_password">Tu contraseña debe tener al menos 8 caracteres (p. ej. \"Hello1234\", \"Solyanka\").</string>
     <string name="common_password">La contraseña que ingresaste es de uso común y no es segura.</string>
     <string name="password_requirement">8 caracteres o más con al menos una mayúscula y una minúscula (p. ej. \"Hello1234\", \"Solyanka\").</string>
-    <string name="failed_network_alert">Parece que estás en una red altamente restrictiva que está bloqueando Windscribe. Utiliza la función "Conexión de emergencia" en la pantalla principal y luego intenta registrarte o iniciar sesión nuevamente. Si no tienes éxito, contáctanos.</string>
+    <string name="failed_network_alert">Parece que estás en una red altamente restrictiva que está bloqueando abpardevpn. Utiliza la función "Conexión de emergencia" en la pantalla principal y luego intenta registrarte o iniciar sesión nuevamente. Si no tienes éxito, contáctanos.</string>
     <string name="failed_network_title">Red restrictiva detectada</string>
     <string name="fa_required_error">Se requiere un código 2FA</string>
     <string name="fa_invalid_error">Código 2FA no válido</string>
@@ -138,7 +138,7 @@
     <string name="state_auth_failed">Error de autenticación</string>
     <string name="state_no_network">Esperando una red utilizable</string>
     <string name="news_feed">Feed de noticias</string>
-    <string name="news_feed_welcome">Encontrará anuncios y noticias generales relacionadas con Windscribe aquí. Tal vez incluso delicioso pastel, ¡a todos les encanta el pastel!</string>
+    <string name="news_feed_welcome">Encontrará anuncios y noticias generales relacionadas con abpardevpn aquí. Tal vez incluso delicioso pastel, ¡a todos les encanta el pastel!</string>
     <string name="news_feed_welcome_title">BIENVENIDO A WINDSCRIBE</string>
     <string name="rate_the_app">Tarifa Windscribe</string>
     <string name="may_be_later">Tal vez más tarde</string>
@@ -208,7 +208,7 @@
     <string name="help_me">¡Ayúdame!</string>
     <string name="logout">Cerrar sesión</string>
     <string name="preference">Preferencias</string>
-    <string name="logout_alert_description">¿Está seguro de que desea cerrar sesión en Windscribe?</string>
+    <string name="logout_alert_description">¿Está seguro de que desea cerrar sesión en abpardevpn?</string>
     <string name="sort_by">Orden de ubicación</string>
     <string name="display_latency">Latencia de visualización</string>
     <string name="preferred_language">Idioma</string>
@@ -228,7 +228,7 @@
     <string name="apps">APLICACIONES</string>
     <string name="always_on">VPN siempre activa</string>
     <string name="always_on_warning">\"Always On\" VPN permite a Android controlar la conexión VPN y garantizar que ningún dato pueda salir del dispositivo a menos que el túnel VPN esté activo.</string>
-    <string name="always_on_setting">Los dispositivos Android 10+ requieren que Always-On VPN esté configurado para que Windscribe se inicie al arrancar el dispositivo.</string>
+    <string name="always_on_setting">Los dispositivos Android 10+ requieren que Always-On VPN esté configurado para que abpardevpn se inicie al arrancar el dispositivo.</string>
     <string name="forget_network">Olvídate de la red</string>
     <string name="network_secured">Asegurado</string>
     <string name="network_unsecured">Mal fijado</string>
@@ -242,7 +242,7 @@
     <string name="auto_start_on_boot">Conexión automática al arrancar</string>
     <string name="enable_start_on_boot">Habilitar Inicio al arrancar</string>
     <string name="grant_permission">Conceder permiso</string>
-    <string name="reason_for_location_permission">Windscribe necesita el permiso de ubicación mientras se ejecuta en segundo plano para que la función \"Lista blanca de red\" funcione.  Este permiso es necesario para acceder a los nombres de las redes Wifi. Este permiso se utiliza únicamente para esta función, así como para la funcionalidad de suplantación de GPS. Sus datos de ubicación no salen de su dispositivo y no se utilizan para nada más.</string>
+    <string name="reason_for_location_permission">abpardevpn necesita el permiso de ubicación mientras se ejecuta en segundo plano para que la función \"Lista blanca de red\" funcione.  Este permiso es necesario para acceder a los nombres de las redes Wifi. Este permiso se utiliza únicamente para esta función, así como para la funcionalidad de suplantación de GPS. Sus datos de ubicación no salen de su dispositivo y no se utilizan para nada más.</string>
     <string name="location_permission_for_ssid">Se requiere permiso de ubicación para configurar los protocolos preferidos y la conexión automática.</string>
     <string name="disclaimer">Renuncia</string>
     <string name="location_permission">Permiso de ubicación</string>
@@ -251,7 +251,7 @@
     <string name="feature3">Sin registro</string>
     <string name="feature4">Desbloquear streaming</string>
     <string name="knowledge_base">Knowledge base</string>
-    <string name="knowledge_base_description">Todo lo que necesitas saber sobre Windscribe.</string>
+    <string name="knowledge_base_description">Todo lo que necesitas saber sobre abpardevpn.</string>
     <string name="talk_to_garry">Habla con Garry</string>
     <string name="talk_to_garry_description">¿Necesitas ayuda? Garry puede ayudarte con la mayoría de los problemas, habla con él.</string>
     <string name="contact_humans">Contactar con \"humanos\"</string>
@@ -358,7 +358,7 @@
     <string name="all">Todo</string>
     <string name="favourite">Favorito</string>
     <string name="static_ip">IP estática</string>
-    <string name="disconnect_alert_no_network">El túnel VPN de Windscribe está en pausa debido a la falta de conectividad de red: compruebe la configuración de red</string>
+    <string name="disconnect_alert_no_network">El túnel VPN de abpardevpn está en pausa debido a la falta de conectividad de red: compruebe la configuración de red</string>
     <string name="node_under_construction_text">Esta ubicación está en mantenimiento. Inténtalo de nuevo más tarde o ve a nuestra página de Estado para obtener más información. https://windscribe.com/status</string>
     <string name="load_loading">Carga</string>
     <string name="load_nothing_found">Nada que ver aquí</string>
@@ -383,7 +383,7 @@
     <string name="preferred_protocol_description_secondary">Elija el mejor protocolo para esta red. Esto anula todas las configuraciones de conexión global.</string>
     <string name="location_order_description">Organice la lista de ubicaciones en orden ascendente del alfabeto, la geografía o la latencia.</string>
     <string name="latency_display_description">Muestre la latencia como barras de intensidad de señal o en milisegundos.</string>
-    <string name="language_description">Localice Windscribe a los idiomas admitidos.</string>
+    <string name="language_description">Localice abpardevpn a los idiomas admitidos.</string>
     <string name="notification_stats_description">Mostrar estadísticas de tráfico en la notificación.</string>
     <string name="location_load_description">Muestra la carga de una ubicación. Un arco de círculo más pequeño significa menos carga (uso).</string>
     <string name="haptic_feedback_description">Respuestas físicas (vibración) a las acciones del usuario</string>
@@ -424,8 +424,8 @@
     <string name="protocol_change_is_not_available_for_custom_config">El cambio de protocolo no está disponible para las configuraciones personalizadas.</string>
     <string name="disconnect">Desconectar</string>
     <string name="emergency_connect">Conexión de emergencia</string>
-    <string name="emergency_connect_description">¿No puede acceder a Windscribe? Conéctese a nuestros servidores para desbloquear su red restrictiva.</string>
-    <string name="emergency_connected_description">Ahora está conectado al servidor de Windscribe. Intente iniciar sesión de nuevo.</string>
+    <string name="emergency_connect_description">¿No puede acceder a abpardevpn? Conéctese a nuestros servidores para desbloquear su red restrictiva.</string>
+    <string name="emergency_connected_description">Ahora está conectado al servidor de abpardevpn. Intente iniciar sesión de nuevo.</string>
     <string name="current_network">RED ACTUAL</string>
     <string name="other_networks">OTRAS REDES</string>
     <string name="required">(Requerido)</string>
@@ -473,7 +473,7 @@
     <string name="allow_all_the_time_location_access_required">\"Permitir todo el tiempo\" ¡Se requiere acceso a la ubicación!</string>
     <string name="enable_location_access">Habilitar el acceso a la ubicación</string>
     <string name="location_permission_required">Se requiere permiso de ubicación</string>
-    <string name="foreground_location_permission_reason">Windscribe necesita el permiso de ubicación para que la función \"Lista blanca de red\" funcione.  Este permiso es necesario para acceder a los nombres de las redes Wifi. Este permiso se utiliza únicamente para esta función, así como para la funcionalidad de suplantación de GPS. Sus datos de ubicación no salen de su dispositivo y no se utilizan para nada más.</string>
+    <string name="foreground_location_permission_reason">abpardevpn necesita el permiso de ubicación para que la función \"Lista blanca de red\" funcione.  Este permiso es necesario para acceder a los nombres de las redes Wifi. Este permiso se utiliza únicamente para esta función, así como para la funcionalidad de suplantación de GPS. Sus datos de ubicación no salen de su dispositivo y no se utilizan para nada más.</string>
     <string name="missing_location_permission">Falta el permiso de ubicación</string>
     <string name="location_permission_is_required_to_use_this_feature_go_to_app_settings_permissions_location_and_select_allow_all_the_time">Se requiere permiso de ubicación para usar esta función. Vaya a la configuración de la aplicación &amp;gt; Permisos &amp;gt; ubicación y seleccione Permitir todo el tiempo.</string>
     <string name="anti_censorship">Evitar Censura</string>
@@ -558,7 +558,7 @@
     <string name="confirmed_email_required">Se requiere correo electrónico confirmado.</string>
     <string name="voucher_code_used_already">El código de cupón ya ha sido utilizado.</string>
     <string name="power_whitelist_title">Desactivar optimización de batería</string>
-    <string name="power_whitelist_summary">Para mantener una conexión estable, elimina Windscribe de la configuración de optimización de batería. Esto garantiza un servicio ininterrumpido para conexiones IKEv2.</string>
+    <string name="power_whitelist_summary">Para mantener una conexión estable, elimina abpardevpn de la configuración de optimización de batería. Esto garantiza un servicio ininterrumpido para conexiones IKEv2.</string>
     <string name="never_aks_again_for_permission">No volver a preguntar</string>
     <string name="slide_puzzle_piece_into_place">Desliza la imagen de la izquierda hasta el hueco de la derecha</string>
     <string name="complete_puzzle_to_continue">Completa el rompecabezas para continuar</string>
@@ -636,7 +636,7 @@ Sus datos de ubicación permanecen en su dispositivo y se utilizan únicamente p
     <string name="add_two_fa">Agregar 2FA</string>
     <string name="already_have_account_log_in">¿Ya tienes una cuenta? Iniciar sesión</string>
     <string name="alternate">Alternativo</string>
-    <string name="anti_censorship_screen_description">Estos degradan el rendimiento, actívelos solo si Windscribe no se conecta normalmente.</string>
+    <string name="anti_censorship_screen_description">Estos degradan el rendimiento, actívelos solo si abpardevpn no se conecta normalmente.</string>
     <string name="anti_censorship_screen_title">Anti-censura</string>
     <string name="anti_censorship_settings">Configuración anti-censura</string>
     <string name="config_title">Título de configuración</string>
@@ -698,9 +698,9 @@ Para máxima seguridad, evita usar este dispositivo en redes no confiables o si 
     <string name="notification_action_connect">Conectar</string>
     <string name="notification_action_turn_off">Desactivar</string>
     <string name="accessibility_status_paused">En pausa, tu tráfico no está protegido</string>
-    <string name="accessibility_status_blocked">Bloqueado, tu internet está desactivado hasta que desactives Windscribe</string>
-    <string name="notification_account_banned">Cuenta bloqueada: desactiva Windscribe para restablecer tu internet</string>
-    <string name="notification_account_expired">Cuenta vencida: desactiva Windscribe para restablecer tu internet y luego mejora tu plan</string>
+    <string name="accessibility_status_blocked">Bloqueado, tu internet está desactivado hasta que desactives abpardevpn</string>
+    <string name="notification_account_banned">Cuenta bloqueada: desactiva abpardevpn para restablecer tu internet</string>
+    <string name="notification_account_expired">Cuenta vencida: desactiva abpardevpn para restablecer tu internet y luego mejora tu plan</string>
     <string name="notification_action_retry">Reintentar</string>
     <string name="notification_awaiting_session">Esperando la actualización de la sesión</string>
     <string name="notification_blocked">No se pudo conectar: el tráfico está bloqueado</string>
